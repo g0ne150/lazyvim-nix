@@ -1,15 +1,13 @@
 {
-  "version": "v16.0.0",
-  "commit": "c10948c50b18fae7f256433afdef09e432410480",
-  "generated": "2026-06-04 16:58:52",
+  "version": "v16.0.2",
+  "commit": "0fa4a847929fc6beae40a3063615a58115678c34",
+  "generated": "2026-11-21 20:34:19",
   "extraction_report": {
     "total_plugins": 105,
-    "mapped_plugins": 97,
-    "unmapped_plugins": 8,
+    "mapped_plugins": 98,
+    "unmapped_plugins": 7,
     "multi_module_plugins": 9,
     "mapping_suggestions": [
-      {
-      },
       {
       },
       {
@@ -38,9 +36,9 @@
       "is_core": false,
       "lazy": true,
       "version_info": {
-        "commit": "f9a3eb2be0b8148df470244e5c25aede3a3a28a5",
-        "sha256": "1wmqb1y2313sxwz2f7ffq08xlf4pp1w3j4gxzc5kch6qic2pz72q",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "782a254c62a61af1d4febddd0d6dbc5ea414a027",
+        "sha256": "16cwf2vfrzy3km28dnyryxqmi93l31yvkkdf5ddz8yaihwnfz009",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -54,12 +52,12 @@
       "is_core": false,
       "cmd": "CopilotChat",
       "version_info": {
-        "commit": "2025f92022bef434de0511c5157a19974a9377a4",
-        "lazyvim_version": "2025f92022bef434de0511c5157a19974a9377a4",
+        "commit": "2b7da97d655416462d4d5c38d0eb1f1eacc900a2",
+        "lazyvim_version": "2b7da97d655416462d4d5c38d0eb1f1eacc900a2",
         "lazyvim_version_type": "commit",
         "branch": "main",
-        "sha256": "105vjvb9zdinx5l9xsj7i50f7lq56kpz894pjv0yfqcmhc3cjb33",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "sha256": "1kpcx5ai49qq58b8p7123l02aa7kyanr6d5i9q98gsglpfb2cnf5",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -126,9 +124,9 @@
         "BufNewFile *.lean"
       ],
       "version_info": {
-        "commit": "fa0d3ba9a77e7e7ed4aacc3c3e3a4400fe5fd50b",
-        "sha256": "1qplyynf270nlk2q4acb8wij6il8ia60lqqlh2d9p453yi32f42r",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "5f759412341a370ac7a9e3308fb99d597f2970b3",
+        "sha256": "1ifq3v67rv1i99lyk902rnidgz1q92jk3a0d5df0lgipcmi5sln8",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -143,11 +141,11 @@
       "lazy": false,
       "priority": 10000,
       "version_info": {
-        "commit": "4704619133b4a8e6cfe124b1e6d1988a3cb4f363",
+        "commit": "fb8ff1fb166e3d8d44cc0fdec438fffcb65d1529",
         "lazyvim_version": "*",
         "lazyvim_version_type": "version",
-        "sha256": "07q9p7nd5nripbakrn5nc5f0mpy34md7k1pag48nvwxdrr269vdf",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "sha256": "0wbhp93rgscag140cfjw29mipy3xxki4cc4r8g42qjiihcarc1sb",
+        "fetched_at": "2026-12-02T08:03:46Z"
       }
     },
     {
@@ -164,9 +162,9 @@
         "GrugFarWithin"
       ],
       "version_info": {
-        "commit": "5506c2f59dc9ab2ed6c233585412b24d31d51521",
-        "sha256": "1n62s1z0r78snlravyh0k4kp5i7gsyi5p78fpgilgqaqs6s8my48",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "91b7e58b6ffc6ddad5acb7a7c1df21257724449e",
+        "sha256": "06cw3x42qgr2qzahbwnaz0w6vpk5qpybg6rwf4a4ya4ccj41l9di",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -186,9 +184,9 @@
         "codecompanion"
       ],
       "version_info": {
-        "commit": "5adf0895310c1904e5abfaad40a2baad7fe44a07",
-        "sha256": "1csfhxf11kq115n7l7pwqg5fw5id7v0bd8r00rfdlnwlsha2n7xw",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "a67f826164c38c836fc6060f32b275c4c43317a7",
+        "sha256": "0dyw63a5fnpiqv3rsx5gmnjyp7bxmgakr4c4avr3vxi6ia4xpql4",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -202,9 +200,9 @@
       "is_core": true,
       "lazy": true,
       "version_info": {
-        "commit": "de740991c12411b663994b2860f1a4fd0937c130",
-        "sha256": "0l1ga86dr2rhfjshiicsw3nn03wrhmdqks8v1gn3xmzdgfd2anz3",
-        "fetched_at": "2025-10-26T20:02:59Z"
+        "commit": "10fc361835c856ba4233ef5ea135b919bf3dce97",
+        "sha256": "1djkrv6nfw7zc2k1nlf5jfdny3vqq38lbc4xwygcipqvjh1pv6jh",
+        "fetched_at": "2026-09-09T07:12:27Z"
       }
     },
     {
@@ -218,9 +216,9 @@
       "is_core": false,
       "event": "LazyFile",
       "version_info": {
-        "commit": "c51a9ca7495b36c05686a85e71d888efb81f1e06",
-        "sha256": "11811fkw80r5xsrjn6h9d1i2dzi58g9m1jy3nbcb1f27fs3m5avg",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "f01c94468247439b6b1067560a9a3e19e96e06d5",
+        "sha256": "0sksk4zdn7jbg71rqra5fns9ihw0jqg6gm3ls740nksxnwg69spa",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -234,9 +232,9 @@
       "is_core": false,
       "lazy": false,
       "version_info": {
-        "commit": "0c15985056bff2f473ceaf04eae31622e21ac25b",
-        "sha256": "0xmzigr3z7rp7sz606lwgl5kivkxbds6x7kipz4qrca9qqwlwfpc",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "53be16a3c11272a975f866cc63aaf31b212e109a",
+        "sha256": "0cm8r3wzsmq5h8m0af9l2rg2ln3jyfj527wql1bx84q25cq8qj78",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -250,9 +248,9 @@
       "is_core": false,
       "event": "LazyFile",
       "version_info": {
-        "commit": "0d1e93684da00ab7c057410fecfc24f434698898",
-        "sha256": "0456q474765p0r0q7frn1n9drl05d16alv7kn9qnw1235d20k81a",
-        "fetched_at": "2025-10-18T04:20:12Z"
+        "commit": "1cc33d347c574c3bd21a4852fc9ffed677c1c58c",
+        "sha256": "1awb9n46q6lvv4f2qlqwhkxwf2qayskw7icbsvsrxjggj7iwvv1r",
+        "fetched_at": "2026-09-09T07:12:27Z"
       }
     },
     {
@@ -268,9 +266,9 @@
         "BufRead Cargo.toml"
       ],
       "version_info": {
-        "commit": "694357861ec9ebf12475ddcdd04ea45a0923c32d",
-        "sha256": "1841gc5rxyl811rn07i7zr5agnwax51rddlzhl6dhw32pgww5apv",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "7039bc1d130e424232a7aa64ceddb170a154ff5b",
+        "sha256": "070m5fxln10bn6c4jixpvn6anasm5qr865fqjm42nbzrwi3px7y9",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -284,9 +282,9 @@
       "is_core": false,
       "lazy": true,
       "version_info": {
-        "commit": "f5eba192f39b453675d115351808bd51276d9de5",
-        "sha256": "1kwp8w92kjn3wn2inhk9ql64az5nfbcd181sr1k87ax5s0d2a5dd",
-        "fetched_at": "2026-03-06T19:13:16Z"
+        "commit": "455808fd0fae06e6d70fadfd61432275db8f34ce",
+        "sha256": "1a8ghidqnfkmlnx0brq89b03k9rqlydl5i8ksgh12n5fqp8q4377",
+        "fetched_at": "2026-09-09T07:12:27Z"
       }
     },
     {
@@ -303,9 +301,9 @@
         "BufNewFile"
       ],
       "version_info": {
-        "commit": "624c01e8175901484eac74512baf35e9dfe269b8",
-        "sha256": "14afp5zg1w1bs63xhipqn8g1if63cb2lcpx5m4hvh76mn8qr5w9w",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "ea18f97c58276e213736c9f0193f7aa4c690693e",
+        "sha256": "0pwxl2bknsc6cnpw4z99bpmq6nrmkvbhw3agfqcmzqkphqrakn7v",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -350,9 +348,9 @@
       "source_file": "extras.util.chezmoi",
       "is_core": false,
       "version_info": {
-        "commit": "73b30df35c6b645ebd2e6a440eea8463ef3c3f47",
-        "sha256": "0c4pjigwd5h299lriai27vnc6r728hbwhrl8m5hballr83mxh2g2",
-        "fetched_at": "2025-11-02T16:46:47Z"
+        "commit": "7a498ea65f658993237fb0469001bdf71f68cf94",
+        "sha256": "0g28bcgn9z29nn4aa8pnqa545sc3c7ryxwrl6xmsa0l1m23cxyrd",
+        "fetched_at": "2026-09-09T07:12:27Z"
       }
     },
     {
@@ -367,9 +365,9 @@
       "is_core": false,
       "enabled": true,
       "version_info": {
-        "commit": "59d70b1bdf8e76e0637e6ebcc150fb6767f67fc5",
-        "sha256": "1vqzh2nfnlsqa32rwmbm1fx0x3ykyi5c7mw3p1nm12kzwjmg0y87",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "5af48b78f6c1310ab1f61131d785387faae4cdd4",
+        "sha256": "0vnbqc5n7654jq94rippfm45v38y4n28g6bpwnkhazkw9750yalx",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -383,10 +381,10 @@
       "is_core": false,
       "lazy": true,
       "version_info": {
-        "commit": "fce1d90e76c59337b6d3778c272c1b972a658269",
+        "commit": "abc95e13502ff3acbed151de97667174b2e4132d",
         "lazyvim_version_type": "version",
-        "sha256": "0gks53akqpacfyz0qh32ylfb7qsd3inwdhppnlqn3pmdsz1pbiig",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "sha256": "17n9lpmhdc8rw6jg62zca42anh4zzds21f49890ywi5qmwyq3r15",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -400,9 +398,9 @@
       "is_core": true,
       "lazy": true,
       "version_info": {
-        "commit": "0303a7208dba448c459767486a38a6ec05c4216b",
-        "sha256": "14k8i2ylw1k9climq914lbxmzpilh43zlgbwyyg9670qj8k2hiai",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "edefef779ab08ce1a4a404713e3012b0d202bd35",
+        "sha256": "0vn6r4ircf32kqyjpa8jkgdmhsqhy5wb0ycyh80g141d9p4csm0i",
+        "fetched_at": "2026-09-09T07:12:27Z"
       }
     },
     {
@@ -420,9 +418,9 @@
         "TypstPreviewUpdate"
       ],
       "version_info": {
-        "commit": "87db18b8d19c8b0eed399f52e4c527ce5afe4817",
-        "sha256": "0p9rxl9zqq14kcycw7463ysdwksq8v768fp938yh69fn60gj4ihi",
-        "fetched_at": "2026-04-02T17:28:07Z"
+        "commit": "b231e0e318378782b210ab57aaf7d81d3b0eea12",
+        "sha256": "0gxrvdapanrq1g335xibrnq99n7mmwh62c6m5xg8chg6l5f98y4l",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -435,9 +433,9 @@
       "source_file": "extras.ai.claudecode",
       "is_core": false,
       "version_info": {
-        "commit": "8ec321279d3d9eddb0ce5f52d4b0d051dafb5743",
-        "sha256": "12bgn3wp5v4hs9c0sjql4ipfx5wipmplamxgw50j3xi331cb5yd2",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "6ad8e0fdbda84486f13f7f1fa4802942f4877f13",
+        "sha256": "1gv3xgap53f3m0hmyi8yy4hjjv88dcs5mq1m1czqgnkhg44946p5",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -467,9 +465,9 @@
       "is_core": false,
       "cmd": "StartupTime",
       "version_info": {
-        "commit": "5f33e50f1e2e2a80370c9094e4c303ea54cd2aea",
-        "sha256": "19mx29gskahcnjgdrmsjrbzj9f09l2745qr4pf0xm6i5p2dx21g5",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "b2de50f190c8139d70d36d82157dd9c1a8212579",
+        "sha256": "1g7j4a8jzcndqcl4qnah1ia3xddszjnj4d70xdgw94rzdsb4mk0m",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -499,9 +497,9 @@
       "is_core": true,
       "event": "VeryLazy",
       "version_info": {
-        "commit": "fcea7ff883235d9024dc41e638f164a450c14ca2",
-        "sha256": "1xm26117d95qcnx2hpi8g469awmsr8wwdg1bmvipgjkzjys78y54",
-        "fetched_at": "2025-11-02T16:46:47Z"
+        "commit": "5f0f270fdc7c5b0c21d903ee85b9cb06f2ac636a",
+        "sha256": "0zjmjmkzhpa6i7h3dfaxv880aggxnvdm9g9ljfhsfczw9igfih7k",
+        "fetched_at": "2026-09-09T07:12:27Z"
       }
     },
     {
@@ -514,11 +512,12 @@
       "source_file": "core.init",
       "is_core": true,
       "version_info": {
-        "commit": "306a05526ada86a7b30af95c5cc81ffba93fef97",
+        "commit": "85c7ff3711b730b4030d03144f6db6375044ae82",
         "lazyvim_version": "*",
         "lazyvim_version_type": "version",
-        "sha256": "01kddiq6jidwm0mgpa8xzpq3v3xy0ljs3y55gkwsdh0gwxv283p4",
-        "fetched_at": "2026-03-06T19:13:16Z"
+        "tag": "v11.17.5",
+        "sha256": "0hyh2dwh2ca7nf48cjsyrmbrnr1xyq530dsl4j6gl0fkg3i397l7",
+        "fetched_at": "2026-09-09T07:12:27Z"
       }
     },
     {
@@ -652,9 +651,9 @@
       "is_core": true,
       "event": "VeryLazy",
       "version_info": {
-        "commit": "123a9fb12e7229342f807ec9e6de478b1102b041",
-        "sha256": "1819dm9grjz6v6y6b80bxdl24q16hrnk1psnlypsldf0j5gbf4ir",
-        "fetched_at": "2025-11-02T16:46:47Z"
+        "commit": "a59d6092213447450191122c9346f309161504cb",
+        "sha256": "0salf56vrbyjmdswbrp86gj391pf4kc4am8cmfaazdyh8pw498ds",
+        "fetched_at": "2026-09-09T07:12:27Z"
       }
     },
     {
@@ -685,9 +684,9 @@
       "event": "VimEnter",
       "enabled": true,
       "version_info": {
-        "commit": "6c6a89d5b068b5251c8bdf0dd57bb921bcfeeb09",
-        "sha256": "056mjyxpr49kq4a82m4psnd4syg31b88rjy8gmi44i0fzxca2jw3",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "4ba26e41990c11620c96c0e1cff20eab65efde4a",
+        "sha256": "0f1jbzfg20rj2fvjvy8qxj7f1jsf7jnb56g01fh6azss78yr2z2p",
+        "fetched_at": "2026-09-09T07:12:27Z"
       }
     },
     {
@@ -701,9 +700,9 @@
       "is_core": false,
       "cmd": "Outline",
       "version_info": {
-        "commit": "2a132953b944561d45b52e4541ebfff71934a742",
-        "sha256": "1ixfzdiillcb9p2m536rw46cmrfydzimlkvsfbm3056q6agw6jz2",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "6f95d46ff1d128fd4e6ec77f660caec6ad40a122",
+        "sha256": "00dxi6wh0jmibw8qr1s7yzky750w4i05lv6pf02zfxdax1n4r1x3",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -720,10 +719,10 @@
       "is_core": false,
       "event": "InsertEnter",
       "version_info": {
-        "commit": "a1d504892f2bc56c2e79b65c6faded2fd21f3eca",
+        "commit": "fe29aba4117227a6df637bc41e4b4fb4e98864a0",
         "lazyvim_version_type": "version",
-        "sha256": "0p2hr29k8cargnzrfnlfs2rnhyvxs83509n6992chani6bqcqdxv",
-        "fetched_at": "2026-04-02T17:28:07Z"
+        "sha256": "03b5s85z728w72wyqpfjgxfmbl20gdgx8i960vwkqh40sx8lp5pm",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -797,9 +796,9 @@
         "plsql"
       ],
       "version_info": {
-        "commit": "a8dac0b3cf6132c80dc9b18bef36d4cf7a9e1fe6",
-        "sha256": "0gzhn6px019kd955di3540ngfn050hwll37wd5hdpj6i1apc5rhp",
-        "fetched_at": "2025-10-24T16:25:12Z"
+        "commit": "8c65c6b02e8434e5360fc78097e489c05e899697",
+        "sha256": "1qb2cpg31ak95acx1dw36amgib99pxjmhxwpih6xin2lzbgds45s",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -818,9 +817,9 @@
         "DBUIFindBuffer"
       ],
       "version_info": {
-        "commit": "07e92e22114cc5b1ba4938d99897d85b58e20475",
-        "sha256": "1zh9smaxav1v8l94lyvlnh2q4r648s20x9ylcl0c3459xlkgvzrr",
-        "fetched_at": "2026-03-06T19:13:16Z"
+        "commit": "afd07819d8efcefc3317205b855ad4e3513b0011",
+        "sha256": "0nzcslzzsjx8im9b3xcxszjfl1w67lnx61pfcjnfblhcfllml8wg",
+        "fetched_at": "2026-09-09T07:12:27Z"
       }
     },
     {
@@ -865,9 +864,9 @@
       "is_core": false,
       "lazy": false,
       "version_info": {
-        "commit": "24e229914182ff301496a3e2c4214b28c4928d3f",
-        "sha256": "02lwns70q1s2h96pd604cv1xs84apfnv2hjpimsnxw3sj4x773nb",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "90cd6619728df9f6161e5691ac247f0fe3437462",
+        "sha256": "16h1qidbvyych59jw8dq45v98mq8rcfddq6kvkykz4m76hg6g4sb",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -881,9 +880,9 @@
       "is_core": false,
       "lazy": true,
       "version_info": {
-        "commit": "7a1d7d49933fbe902b84b55f352a3b10fd587331",
-        "sha256": "0psq619y30zmvxim1q7nj636bisg6n3w4d817jmb8bvvadjjy9dv",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "028d843a892b4920d8306216369aeee9fbcebae5",
+        "sha256": "1wfda6n8p6bpqd9ac4gydg37kjjxi3d3grm4wlx8001z8hffn0rc",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -897,9 +896,9 @@
       "is_core": true,
       "event": "LazyFile",
       "version_info": {
-        "commit": "25050e4ed39e628282831d4cbecb1850454ce915",
-        "sha256": "1bvvkxa0vi5nd9a2dkjpysck66zlfghihj1q517qfjad5ix8h5r3",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "c0862d382a35b7b45757d8d151a6a634c09bf3ce",
+        "sha256": "0q9lx1m5s4awmx2fdv20f0l5k21bac2251gnwhamz5z868g4d2vk",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -930,9 +929,9 @@
       "is_core": false,
       "event": "LazyFile",
       "version_info": {
-        "commit": "d28a3f70721c79e3c5f6693057ae929f3d9c0a03",
-        "sha256": "0n3yalz8nnv5m07r86lh2r5kqvfb6m9wxz51m12y5simzryzvkjm",
-        "fetched_at": "2026-03-06T19:13:16Z"
+        "commit": "f1e186e44d3b7f9ae918008e2c28ce37c6023d2d",
+        "sha256": "0g3ki4cgh7ibv74gdxanmjfdv961qzimqlh1dv17z9k04mgdlp5x",
+        "fetched_at": "2026-09-09T07:12:27Z"
       }
     },
     {
@@ -945,9 +944,9 @@
       "source_file": "extras.lang.clojure",
       "is_core": false,
       "version_info": {
-        "commit": "710537ff5cd669c5a76c5f5b6a9169fd9b913d18",
-        "sha256": "0b84bjccw2qirhwr6pma5dj4aw5l1v9mwk6l0aphmvxsq274k8x1",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "14c279cc7241d97585f8000dfd7dcdbca9fb4458",
+        "sha256": "1pkxbh4mkfpax73vgcwz019nmi9h408r67hn0yqcbmayxfx8vpz8",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -960,9 +959,9 @@
       "source_file": "core.lsp",
       "is_core": true,
       "version_info": {
-        "commit": "0a695750d747db1e7e70bcf0267ef8951c95fc83",
-        "sha256": "0y9r8mhb8cd9ggggj3p2hcmp360v4f73p3l4127n5mw7bwrg4pw2",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "761d376b5fbe6b21f659432ffadc1205c660176c",
+        "sha256": "0xhwaddw5pav95yxjfi5507hp5cyhxj2mji1nkrbqh2wfm9v3w16",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -975,9 +974,9 @@
       "source_file": "core.formatting",
       "is_core": true,
       "version_info": {
-        "commit": "16ba83bfc8a25f52bb545134f5bee082b195c460",
-        "sha256": "1pirhwmzb4v622gbcl4cm7py5d5zhyadl94apcha7dqb8v8s4j2s",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "2a6940af80375532e5e9e7c1f2fc6319a1b7a69d",
+        "sha256": "1f7nm20ynjgsipxxi2pbmbhvqqnwjn7pk41njcknhycrkjbkj7ng",
+        "fetched_at": "2026-09-09T07:12:27Z"
       }
     },
     {
@@ -1010,9 +1009,9 @@
       "source_file": "extras.dap.core",
       "is_core": false,
       "version_info": {
-        "commit": "531771530d4f82ad2d21e436e3cc052d68d7aebb",
-        "sha256": "1xy2jcyljrdjfzfbxi41cdgl7kr08p0z1ndm2ssk5jl5spagj056",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "cfa2d58f4537aca6ca83e2de1a0d9f1491121264",
+        "sha256": "07z37bzfm0zw4bvjx1jvmll14d7jg94bwkbh1mfvgmlrr4pq8gpm",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -1045,9 +1044,9 @@
       "is_core": true,
       "event": "LazyFile",
       "version_info": {
-        "commit": "d48f3a76189d03b2239f6df1b2f7e3fa8353743b",
-        "sha256": "1vz0b6jxrdj3fnaimkw6jaclqdkk4p9y85c79v4nf50a9l44ssg6",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "6bf29b9dbdad60b38b489b23309c22ba6d4c915a",
+        "sha256": "1i475rpwnf806xrmlh7w4nvaczarmcsakhj2fp0hmcrl6pcdph1p",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -1082,9 +1081,9 @@
         "cabalproject"
       ],
       "version_info": {
-        "commit": "f7482c1097007e8bac0502c0644e375a12ae72ba",
-        "sha256": "13dzrnv6ywpv999as8pg2n77rv949czprisqxrzywsh9ppq04a07",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "c85f8e3b788b1cafcdad758c38afecf73d5cd242",
+        "sha256": "007wva0wqvmvhwvhd89rp43q9abb5ls2bl9f0r2q25z5m8vaahvy",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -1103,10 +1102,10 @@
         "cabalproject"
       ],
       "version_info": {
-        "commit": "f47e2e55f4618de5d1c9bdc6d8bdf8d623b771ae",
+        "commit": "702684530359342aea6b64dc2e9e36404d2b02e2",
         "lazyvim_version_type": "version",
-        "sha256": "1is2s1hda0ndccrrkhl9k31csm1k9rdzppg6rw0hxx7q2ahy57y7",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "sha256": "1gjyyfns5176gzjcrc5n121apbw66iif6xf6wjkdkhnnnml19j0n",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -1122,9 +1121,9 @@
         "rust"
       ],
       "version_info": {
-        "commit": "e4a22656056c568a577a2a64ecbc4fb602215792",
-        "sha256": "1dwipcwqra4gphwjip8aqyzdqpzx5jyqhnqhm8zj74l1rsgqid8d",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "e505aadad1a57d8d96b9fe5ce2bc0e5005264c48",
+        "sha256": "19ddrsy9xxj1jmhycgql7y5k8y16rwmzfbyiqb94wmdwhf69i075",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -1143,9 +1142,9 @@
         "BufNewFile"
       ],
       "version_info": {
-        "commit": "229b79051b380377664edc4cbd534930154921a1",
-        "sha256": "0aryqmcvab9jpmcdbvgvxiqwp2da17wcmd8p7m7pcr5nw1ip0f24",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "4648fd8ba5c678d7e2db75ae44ffac269bb589d8",
+        "sha256": "1p7c4g34v0myv7pkycgbyxq3jdy7y09393ik8fbapfc48641cb0p",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -1196,9 +1195,9 @@
       "is_core": true,
       "event": "VeryLazy",
       "version_info": {
-        "commit": "268ee376924c4c6a75935e9be73d3db5ad2eec46",
-        "sha256": "0cm5r6hjng49039slkg3l1hq22fga0qzjc2rhd5rh6rv59ndz604",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "813d10a43d5d4eda4816e6a27eb6bf6250f75ea8",
+        "sha256": "1rzllxh6ms56hll2dcasbbs0v3yrnxar60akd08lilxnhb3fqpcc",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -1212,9 +1211,9 @@
       "is_core": false,
       "event": "VeryLazy",
       "version_info": {
-        "commit": "a133965b027a6377fddca43f11659af357c12758",
-        "sha256": "08k9q9i5wmjw5vbgzyb2bwa50c3blswmzpjgdk70llan1q98j9wr",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "e9c962aaa2c51e856ba7efd553eeaab965e782ad",
+        "sha256": "1p6ng78x02dnpihl94kzsxriv99jvxjn0azn4azfxzya2khkqjbj",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -1233,9 +1232,9 @@
       "is_core": false,
       "event": "VeryLazy",
       "version_info": {
-        "commit": "fc87ba6554f182161d9a4bab5017c575571f000f",
-        "sha256": "19adn76xi24klm6hv8yxzhv3wvk8fjdvv7iz3q4j3ih9i180plch",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "849c243e0fc5265c95e751cf8ece23f20daa4dd5",
+        "sha256": "15zhqjq37wqwvk2jhflnya26bk8w5xx8bxn6ny1gqzha4kbcadrw",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -1254,9 +1253,9 @@
       "is_core": false,
       "event": "VeryLazy",
       "version_info": {
-        "commit": "5af2b6be4a4beb673f3196a414f6fd932bbedd48",
-        "sha256": "1yz5qvy3iajhv6dxhhy8y0yf0zlc86pcn7gr379ky28h0lxxjnqd",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "f527407247245d121ca65d539d7a8a3686938915",
+        "sha256": "1j9djcww42r7680grpgbym8j54rh0425wbrqanap9gyrg6831lxg",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -1269,9 +1268,9 @@
       "source_file": "extras.editor.mini-files",
       "is_core": false,
       "version_info": {
-        "commit": "500f9e18f3ae387b5aecf2261e33845bc5dd7b68",
-        "sha256": "0mq78g8z831m5bw8vyb8mdwjqwgyxafp7c82r7ni5lryg6b9vsl8",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "9898bee3b9004a3adf1b0c1b6ba984eae87082c2",
+        "sha256": "1g2qa9mhyidb9bk1dapkdgb958pys7xhqyka11p2x3j7akqcsygf",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -1285,9 +1284,9 @@
       "is_core": false,
       "event": "LazyFile",
       "version_info": {
-        "commit": "e25cf080aae092a651a92fa5e477f64a61adbebf",
-        "sha256": "1d3w6vasq7jh1knpi3dd4r32kk58chqxmlpywlw9bakq0l5mx26j",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "012ae1f3070ad47973d09c730091be2ee4bef09c",
+        "sha256": "0zr39ba1g7k40y4srbql4yqppzy433z38a26ydhjwfngy4zlwld0",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -1306,9 +1305,9 @@
       "is_core": true,
       "lazy": true,
       "version_info": {
-        "commit": "520995f1d75da0e4cc901ee95080b1ff2bc46b94",
-        "sha256": "1qksd6d0yihsia6w3dld3sf9aaykdv931spd8bl0mnn060an5ba3",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "5d58117d176c133f4cb5585ec8cb3450881c89a0",
+        "sha256": "1gjjv6fiyycjli5plrnb8hd0m30clvykvpmm0x6k6n9fp1ism4hg",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -1327,10 +1326,10 @@
       "is_core": false,
       "event": "LazyFile",
       "version_info": {
-        "commit": "ad19b1f02223391f3d40440f7ff10607f0043585",
+        "commit": "9cc15a46d5082ee75b921b6be8c1f7784da7eea9",
         "lazyvim_version_type": "version",
-        "sha256": "104mib5i742dzrz7rc159ik711d3qy7mr2kwbn0dqwyj7xcshjdd",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "sha256": "033jgvad6i4lw6yazxclva7998wp4nwbl560vmj73jbr236pf8p3",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -1349,9 +1348,9 @@
       "is_core": false,
       "event": "VeryLazy",
       "version_info": {
-        "commit": "a776027e68fe763987a0132d59877d651a7c0130",
-        "sha256": "1iq2xav20mqgxn5vf6smjv0xnp11hy7zxmsyanh8vxci42qhgqvz",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "640f7e3524e4d749d4dcaf1b462d974c3d38bd73",
+        "sha256": "07m4j92wkmkxi76vk806wj347n5n0qv4lzdppki4lw4y94nkyrw0",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -1370,9 +1369,9 @@
       "is_core": true,
       "event": "VeryLazy",
       "version_info": {
-        "commit": "30cf2f01c4aaa2033db67376b9924fa2442c05d6",
-        "sha256": "03qaba64z89c0xrz6bm7fxkvpnwpdzvapv486fzji8vvrz67pfdc",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "e332261859814c307e72458222070f84b6d6f4e8",
+        "sha256": "1br1ijcr8l47hpvfcwwdrx0gvkvfrvmfw3l1wald3irqyhrbsxvp",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -1387,9 +1386,9 @@
       "is_core": false,
       "event": "InsertEnter",
       "version_info": {
-        "commit": "9a08aa14e02abb790c823a622d7d6c736cbbe65a",
-        "sha256": "18j6niish1h87p5bl8bgccc4g87ica442ffrk2xyf1k20gc2s3yp",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "493cc4678488b6352b54fb722eda739014f65129",
+        "sha256": "1ygp2k2d5frgd65vyxlwl9mi9qikvab23rxnl2wd1qi3sk8b6qiy",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -1408,10 +1407,10 @@
       "is_core": false,
       "event": "VimEnter",
       "version_info": {
-        "commit": "a7d8b353cf120fee32bb5d88e7a9de5eaec746e7",
+        "commit": "f223d4a4e05d57d09950d36dcca207413d809af3",
         "lazyvim_version_type": "version",
-        "sha256": "158v4k87xq58lrhmzyfrmrsdgnh1wbq1bybaw0hhc8cmljcpffkz",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "sha256": "0hlvyd62xd2m8k93s4p8cj4hd5pqm8040ifqhzfpq3qx5bac8bhh",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -1429,9 +1428,9 @@
       "source_file": "extras.coding.mini-surround",
       "is_core": false,
       "version_info": {
-        "commit": "03dee7d518eb783907e5876cf569a18d7120b166",
-        "sha256": "0bgkk30vjlrlx26wbbk8c3n814b30dyvgf8cw7y5pd537q2i2rhi",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "77f376bdebb3440ad13bc40b48062b29bccb7577",
+        "sha256": "0mf8zzrlg9fyh5gccbqvnbmj812d1h842x3zzyldaakmjbh2slmi",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -1445,9 +1444,9 @@
       "is_core": false,
       "cmd": "Neotree",
       "version_info": {
-        "commit": "655b22b8515f3c4337bcdabe1b5c3f13a7744737",
-        "sha256": "1hnfzs3c99s25pbmg5g1lxxxaxg2yd6kh2d9vk9sn7n2av05cayl",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "760d9701953ad2b0277fe9776ba99bb011ecac2b",
+        "sha256": "0y0icf03yf097jr1ridmfvmp86l5vg36xd2d0i8783cnyydknw3g",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -1461,9 +1460,9 @@
       "source_file": "extras.test.core",
       "is_core": false,
       "version_info": {
-        "commit": "ad991822b7076b1d940b33a9d6d0d30416d5df81",
-        "sha256": "1mcq61p5dkxsb4x6f54fy5nypw0xkhbml44b99q20d7ngm6hgzz5",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "27bf921498043f7ecd821d6db68d05de244bbd02",
+        "sha256": "1cynfiaic9x2mbjkaxkw0g0mcw8xkrdpzx5sdk7kd4bw8cw38986",
+        "fetched_at": "2026-09-09T07:12:27Z"
       }
     },
     {
@@ -1486,12 +1485,12 @@
         "TSUninstall"
       ],
       "version_info": {
-        "commit": "4916d6592ede8c07973490d9322f187e07dfefac",
-        "lazyvim_version": "4916d6592ede8c07973490d9322f187e07dfefac",
+        "commit": "52773f0d13a0c11d0c3ef33c14ab6ecc1c17148b",
+        "lazyvim_version": "52773f0d13a0c11d0c3ef33c14ab6ecc1c17148b",
         "lazyvim_version_type": "commit",
         "branch": "main",
-        "sha256": "0wgwbxi6h99fsp901xysm0424lhgrh9fq1nlck02m53qbfs7l11x",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "sha256": "0cmvfpvr4jqknjpf0m25gq1dxmp7d1rxd685qwjppihdib78wjnz",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -1505,9 +1504,9 @@
       "is_core": false,
       "event": "LazyFile",
       "version_info": {
-        "commit": "b311b30818951d01f7b4bf650521b868b3fece16",
-        "sha256": "05j26xaj672vw2bqw7amdwsx06sh2hvjx59c6rd4plhd0fyhjnfq",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "8decd73460d26ef0a0befb745d022dd1fc2c38b8",
+        "sha256": "0q3mmmv7qgsmlr2g4k2rkpy4lhbz3g13jizcqc6m25pa0p2sy2ad",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -1521,12 +1520,12 @@
       "is_core": true,
       "event": "VeryLazy",
       "version_info": {
-        "commit": "851e865342e5a4cb1ae23d31caf6e991e1c99f1e",
-        "lazyvim_version": "851e865342e5a4cb1ae23d31caf6e991e1c99f1e",
+        "commit": "5c7b0263797dfd1bd6202f2b219f3b53a80b2187",
+        "lazyvim_version": "5c7b0263797dfd1bd6202f2b219f3b53a80b2187",
         "lazyvim_version_type": "commit",
         "branch": "main",
-        "sha256": "03dbmmc1s63ygm11mn27sx3bg43ygcy12c40kdbc3giha8953skw",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "sha256": "1chfsivzkxwaccg89hhzj3njdsq7dshm301z4bfbzzyw7y5sizg5",
+        "fetched_at": "2026-09-09T07:12:27Z"
       }
     },
     {
@@ -1557,9 +1556,9 @@
       "is_core": false,
       "event": "LazyFile",
       "version_info": {
-        "commit": "01f8e62ea11603e59ad9ff7afcfa94fd183f76d6",
-        "sha256": "1x8bbq4zh1gqmqd3633zxzv6airwf9bzl9jml2lzyks4bi8gfv02",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "0b281893e36fe147077b49f022bf9cd78af3ad12",
+        "sha256": "00dfmljzp3x14ja65639gxk6wi5fanbfrjhwvadxby4lqxigdbp4",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -1599,9 +1598,9 @@
       ],
       "cmd": "Octo",
       "version_info": {
-        "commit": "c86a43da3514dbe916eb96ecac4d776890078786",
-        "sha256": "0bsllqv8lasn2vlkg5476ryaqa9860ma36hkdq284p5gixkz6wix",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "0ddca04c02aab8ba18d2072f9b855f3806adad54",
+        "sha256": "1bcnwsg0lj48ns9k6z37jic5a7ngza8kqmjgpmxk3fyl27vibpar",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -1631,9 +1630,9 @@
       "source_file": "extras.dap.core",
       "is_core": false,
       "version_info": {
-        "commit": "1a66cabaa4a4da0be107d5eda6d57242f0fe7e49",
-        "sha256": "0ygsgm8qqyk74pckjp17sd0w4arniqbiqxvhv119pz7zhl7i9y17",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "cc9dd33aade7f20bae414d0cba163bc60d4d4b43",
+        "sha256": "0cnw1gxdyv9fzi8jrdf9l4fcdr5b881z0all6lps7sa9dplzzbfd",
+        "fetched_at": "2026-09-09T07:12:27Z"
       }
     },
     {
@@ -1676,9 +1675,9 @@
         "java"
       ],
       "version_info": {
-        "commit": "4cc98f07ec96bb748a8796831767538e0e4f9be4",
-        "sha256": "1m29hvkflrry6wxpryh5wk7r3lgm16vgqq6jddp42af9qrj8nydr",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "a4b20656bf1014404dd63bf9fd5f22fcc50fee52",
+        "sha256": "03qdnhkk4rnq23pdgsakwpk9hw12lsbaxsw2zyq14afzc7rrqnnx",
+        "fetched_at": "2026-09-09T07:12:27Z"
       }
     },
     {
@@ -1692,9 +1691,9 @@
       "is_core": false,
       "cmd": "IncRename",
       "version_info": {
-        "commit": "0074b551a17338ccdcd299bd86687cc651bcb33d",
-        "sha256": "0j462887d25sajqg3qnwwm3wy8nm8pqd782y399m694nw04g6fsq",
-        "fetched_at": "2026-03-06T19:13:16Z"
+        "commit": "ddff8bd3eccedf043bd73f5bf89cf90d2d6d8105",
+        "sha256": "158xdz390q6gv9gasd6xh67cdlc789y9i7jkbvzyp4pwba9acr0i",
+        "fetched_at": "2026-09-09T07:12:27Z"
       }
     },
     {
@@ -1708,9 +1707,9 @@
       "is_core": false,
       "event": "VeryLazy",
       "version_info": {
-        "commit": "9e9378d6ee34bb3782e0e8c63d9ec8ca618b479b",
-        "sha256": "0sv80i4dfxr5g1yg9s60bym7w17sk2wvdlkwi7m1xi8575gjbgc4",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "f6cb57c342268177f719acc3968b9d8de3ecc969",
+        "sha256": "065761lyr33yza1pz2mlzw9jawqaxp5k9vz5gp1plflvq9af0lj0",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -1742,9 +1741,9 @@
       "cmd": "ConformInfo",
       "lazy": true,
       "version_info": {
-        "commit": "619363c30309d29ffa631e67c8183f2a72caa373",
-        "sha256": "07vw8kbrf5glfskmh29rn6grya513hrlywa867n5hf1apc5szid4",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "016802de402556da54c36bd7359b441266b01cdd",
+        "sha256": "1q1b5dg6x1ch2w16axq3ppvc9yjz2vqlyqfswv74ysh3k4p10ngd",
+        "fetched_at": "2026-09-09T07:12:27Z"
       }
     },
     {
@@ -1833,9 +1832,9 @@
       "is_core": true,
       "event": "LazyFile",
       "version_info": {
-        "commit": "88c1453db4ba7dd24131086fe51fdf74e587d275",
-        "sha256": "18ilqgm01cgfngxrlrdiddjb3xqh3pzgcxk360jxri8307vmzw3f",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "d7220b55e16ed3c04e88086256def5d282429493",
+        "sha256": "1fxz4bw3kzk3v79kmvqxz3dcfky9shf6kh2hramw9gvsvmm38h1g",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -1882,9 +1881,9 @@
         "AvanteToggle"
       ],
       "version_info": {
-        "commit": "adec75957134b8ab4a37da35151671c2849f8599",
-        "sha256": "018l3hc4dnbgghj5gb8kpfy6znqijb5j0k20piddgblr7n1qwhd7",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "fc021f7e0881370aff93f70e4650cbe8669c5912",
+        "sha256": "1p9np0lspkjl1pyw9pzdx0hal4lqqrmj86db0sfvn6kg2sq0ln2d",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     },
     {
@@ -1899,9 +1898,9 @@
       "event": "BufReadPost",
       "cmd": "Copilot",
       "version_info": {
-        "commit": "1d457ad5f267b8ef855a6b8b3fe152403cb00947",
-        "sha256": "0gbmdgmjg6c5dck6wwgyq3l9p9vfx8la8gn081b8w8ndgjhsnqvv",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "ba6c1c7e7b2b6b0a93838097bd09c7c83afa30d3",
+        "sha256": "1msjqqdk5kcw3a09qsy10sqvnq7z2i1baksjkyfhzwvmikj8i007",
+        "fetched_at": "2026-11-21T20:34:00Z"
       }
     }
   ]
