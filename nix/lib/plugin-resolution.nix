@@ -3,6 +3,25 @@
 
 let
   self = {
+  # Guard lazy.nvim's runtime :helptags calls against read-only Nix store paths.
+  # Nix's buildVimPlugin already generates doc/tags at build time.
+  patchLazyNvim = plugin:
+    if plugin == null then null
+    else plugin.overrideAttrs (old: {
+      postPatch = (old.postPatch or "") + ''
+        if [ -f lua/lazy/help.lua ]; then
+          substituteInPlace lua/lazy/help.lua \
+            --replace-warn 'vim.cmd.helptags(Config.plugins["lazy.nvim"].dir .. "/doc")' \
+            'if vim.fn.filewritable(Config.plugins["lazy.nvim"].dir .. "/doc") == 2 then vim.cmd.helptags(Config.plugins["lazy.nvim"].dir .. "/doc") end'
+        fi
+        if [ -f lua/lazy/manage/task/plugin.lua ]; then
+          substituteInPlace lua/lazy/manage/task/plugin.lua \
+            --replace-warn 'if Util.file_exists(docs) then' \
+            'if Util.file_exists(docs) and vim.fn.filewritable(docs) == 2 then'
+        fi
+      '';
+    });
+
   # Helper function to build a vim plugin from source
   buildVimPluginFromSource = pluginSpec:
     let
@@ -169,7 +188,7 @@ let
       else null;
 
       # Final plugin selection
-      finalPlugin =
+      selectedPlugin =
         if useNixpkgs && nixPlugin != null then
           nixPlugin
         else if sourcePlugin != null then
@@ -178,6 +197,12 @@ let
           nixPlugin  # Fallback to nixpkgs even if version doesn't match
         else
           null;
+
+      finalPlugin =
+        if pluginSpec.name == "folke/lazy.nvim" then
+          self.patchLazyNvim selectedPlugin
+        else
+          selectedPlugin;
 
       # Enhanced debug trace
       debugTrace =

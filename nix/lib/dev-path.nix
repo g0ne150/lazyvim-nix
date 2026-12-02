@@ -16,7 +16,10 @@ rec {
             inherit plugin;
             inherit isMultiModule;
             linkNames = [ (getLinkPath spec.name) ]
-              ++ lib.optional isMultiModule mapping.module;
+              ++ lib.optional isMultiModule mapping.module
+              # Forked LazyVim still declares "LazyVim/LazyVim" internally in
+              # lua/lazyvim/plugins/init.lua, which rewrites plugin.url after import.
+              ++ lib.optional (spec.name == "g0ne150/LazyVim") (getLinkPath "LazyVim/LazyVim");
           }
         else null
       ) allPluginSpecs allResolvedPlugins;
