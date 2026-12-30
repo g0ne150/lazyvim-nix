@@ -139,7 +139,7 @@ let
       '';
 
 in
-{
+rec {
   # Derive automatic treesitter parsers
   automaticTreesitterParsers =
     cfg: enabledExtraNames:
@@ -226,6 +226,23 @@ in
       );
     in
     parsers;
+
+  # Parsers for a source-built nvim-treesitter under the "nixpkgs" strategy:
+  # parsers in the manifest are built from source so they match its queries.
+  # The others have no queries in the pinned nvim-treesitter and keep coming
+  # from nixpkgs, instead of failing the build as under "latest".
+  treesitterGrammarsForPinnedQueries =
+    parserNames:
+    let
+      split = lib.partition (parserName: builtins.hasAttr parserName parserManifest.parsers) parserNames;
+    in
+    pkgs.symlinkJoin {
+      name = "treesitter-parsers-pinned";
+      paths = [
+        (treesitterGrammarsFromSource split.right)
+        (treesitterGrammars split.wrong)
+      ];
+    };
 
   # Check if parser manifest is available
   hasParserManifest = parserManifestExists && (parserManifest.parsers or { }) != { };

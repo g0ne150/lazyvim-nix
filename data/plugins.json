@@ -1,13 +1,53 @@
 {
-  "version": "v16.0.2",
-  "commit": "0fa4a847929fc6beae40a3063615a58115678c34",
-  "generated": "2026-11-21 20:34:19",
+  "version": "v16.1.0",
+  "commit": "3160cd5e6ad979e7da9130e5b96e32e25ace771b",
+  "generated": "2026-12-25 08:45:52",
   "extraction_report": {
-    "total_plugins": 105,
-    "mapped_plugins": 98,
-    "unmapped_plugins": 7,
+    "total_plugins": 146,
+    "mapped_plugins": 119,
+    "unmapped_plugins": 27,
     "multi_module_plugins": 9,
     "mapping_suggestions": [
+      {
+      },
+      {
+      },
+      {
+      },
+      {
+      },
+      {
+      },
+      {
+      },
+      {
+      },
+      {
+      },
+      {
+      },
+      {
+      },
+      {
+      },
+      {
+      },
+      {
+      },
+      {
+      },
+      {
+      },
+      {
+      },
+      {
+      },
+      {
+      },
+      {
+      },
+      {
+      },
       {
       },
       {
@@ -36,9 +76,9 @@
       "is_core": false,
       "lazy": true,
       "version_info": {
-        "commit": "782a254c62a61af1d4febddd0d6dbc5ea414a027",
-        "sha256": "16cwf2vfrzy3km28dnyryxqmi93l31yvkkdf5ddz8yaihwnfz009",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "commit": "56338e1e2c58b4a94db969251cab4963d3fc241a",
+        "sha256": "01ib021hjpf4mhn8pmz89bw8cf5gdyqfz9c8aqdg3bib5sg6kawg",
+        "fetched_at": "2026-12-25T08:45:26Z"
       }
     },
     {
@@ -124,16 +164,36 @@
         "BufNewFile *.lean"
       ],
       "version_info": {
-        "commit": "5f759412341a370ac7a9e3308fb99d597f2970b3",
-        "sha256": "1ifq3v67rv1i99lyk902rnidgz1q92jk3a0d5df0lgipcmi5sln8",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "commit": "22a6cf97b18b10c04cff1d1f48c777c12f26cd98",
+        "sha256": "1sz68j5w9n9j9iff0md0flhh8cdvlc5145zcvs0ria4a4slk2bhn",
+        "fetched_at": "2026-12-25T08:45:26Z"
+      }
+    },
+    {
+      "name": "L3MON4D3/LuaSnip",
+      "owner": "L3MON4D3",
+      "repo": "LuaSnip",
+      "loadOrder": 7,
+      "dependencies": [
+        "rafamadriz/friendly-snippets"
+      ],
+      "source_file": "extras.coding.luasnip",
+      "extra_sources": [
+        "extras.lang.haskell"
+      ],
+      "is_core": false,
+      "lazy": true,
+      "version_info": {
+        "commit": "8f449f085441b134cc7c14f7b4cb55b881f6871a",
+        "sha256": "00vs0mlg7nq67npq04x47q60k2bd3jc4grvvw5ipjy4h0xbkr1lg",
+        "fetched_at": "2026-12-12T18:18:57Z"
       }
     },
     {
       "name": "g0ne150/LazyVim",
       "owner": "g0ne150",
       "repo": "LazyVim",
-      "loadOrder": 7,
+      "loadOrder": 8,
       "dependencies": {
       },
       "source_file": "core.init",
@@ -141,18 +201,18 @@
       "lazy": false,
       "priority": 10000,
       "version_info": {
-        "commit": "fb8ff1fb166e3d8d44cc0fdec438fffcb65d1529",
+        "commit": "a3e9788c19623fe8b6ec338f3b4146b30f77881f",
         "lazyvim_version": "*",
         "lazyvim_version_type": "version",
-        "sha256": "0wbhp93rgscag140cfjw29mipy3xxki4cc4r8g42qjiihcarc1sb",
-        "fetched_at": "2026-12-02T08:03:46Z"
+        "sha256": "1mczrpsvggz344fbifkzcaxcckw8d1n4kxm0wmwghib7vp9b1b8s",
+        "fetched_at": "2026-12-30T15:41:00Z"
       }
     },
     {
       "name": "MagicDuck/grug-far.nvim",
       "owner": "MagicDuck",
       "repo": "grug-far.nvim",
-      "loadOrder": 8,
+      "loadOrder": 9,
       "dependencies": {
       },
       "source_file": "core.editor",
@@ -162,16 +222,16 @@
         "GrugFarWithin"
       ],
       "version_info": {
-        "commit": "91b7e58b6ffc6ddad5acb7a7c1df21257724449e",
-        "sha256": "06cw3x42qgr2qzahbwnaz0w6vpk5qpybg6rwf4a4ya4ccj41l9di",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "commit": "2ae674a4e8decb5f5eee099d573fa551e8761f6b",
+        "sha256": "1hgmg4l4kpdvzxqvjyiqdis434488bkynw7arw9g7w9c770g3i9h",
+        "fetched_at": "2026-12-25T08:45:26Z"
       }
     },
     {
       "name": "MeanderingProgrammer/render-markdown.nvim",
       "owner": "MeanderingProgrammer",
       "repo": "render-markdown.nvim",
-      "loadOrder": 9,
+      "loadOrder": 10,
       "dependencies": {
       },
       "source_file": "extras.lang.markdown",
@@ -184,16 +244,16 @@
         "codecompanion"
       ],
       "version_info": {
-        "commit": "a67f826164c38c836fc6060f32b275c4c43317a7",
-        "sha256": "0dyw63a5fnpiqv3rsx5gmnjyp7bxmgakr4c4avr3vxi6ia4xpql4",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "commit": "d0eec75532054052517b493f70d9e804fb40a35c",
+        "sha256": "1lhakxq3460jn02pkx56im7fv1bs307wizsf6nv6ngqbm3lr1v5l",
+        "fetched_at": "2026-12-11T17:49:56Z"
       }
     },
     {
       "name": "MunifTanjim/nui.nvim",
       "owner": "MunifTanjim",
       "repo": "nui.nvim",
-      "loadOrder": 10,
+      "loadOrder": 11,
       "dependencies": {
       },
       "source_file": "core.ui",
@@ -206,10 +266,25 @@
       }
     },
     {
+      "name": "Nsidorenco/neotest-vstest",
+      "owner": "Nsidorenco",
+      "repo": "neotest-vstest",
+      "loadOrder": 12,
+      "dependencies": {
+      },
+      "source_file": "extras.lang.dotnet",
+      "is_core": false,
+      "version_info": {
+        "commit": "de30c7978937d07e6d29ab7807a00fad1c61120b",
+        "sha256": "16s6bmgpljyxl70hzj6z85qjy1n7ld0fnaxsr3dkiykv9l28aizy",
+        "fetched_at": "2026-12-12T18:18:57Z"
+      }
+    },
+    {
       "name": "Olical/conjure",
       "owner": "Olical",
       "repo": "conjure",
-      "loadOrder": 11,
+      "loadOrder": 13,
       "dependencies": {
       },
       "source_file": "extras.lang.clojure",
@@ -222,26 +297,56 @@
       }
     },
     {
+      "name": "PaterJason/cmp-conjure",
+      "owner": "PaterJason",
+      "repo": "cmp-conjure",
+      "loadOrder": 14,
+      "dependencies": {
+      },
+      "source_file": "extras.lang.clojure",
+      "is_core": false,
+      "version_info": {
+        "commit": "8c9a88efedc0e5bf3165baa6af8a407afe29daf6",
+        "sha256": "1izh45qn90d5ramhnzwvdalg8as9273r4p4flcwaf2klr8drff5r",
+        "fetched_at": "2026-12-12T18:18:57Z"
+      }
+    },
+    {
       "name": "R-nvim/R.nvim",
       "owner": "R-nvim",
       "repo": "R.nvim",
-      "loadOrder": 12,
+      "loadOrder": 15,
       "dependencies": {
       },
       "source_file": "extras.lang.r",
       "is_core": false,
       "lazy": false,
       "version_info": {
-        "commit": "53be16a3c11272a975f866cc63aaf31b212e109a",
-        "sha256": "0cm8r3wzsmq5h8m0af9l2rg2ln3jyfj527wql1bx84q25cq8qj78",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "commit": "68ecb8237ee6d2fc9acfc40c5f6a23b509bd9c50",
+        "sha256": "1y0mwbjinkijl6cfjzrjvidh0m31dzlbjbc4xl8gdy9dk9mgpxcc",
+        "fetched_at": "2026-12-25T08:45:26Z"
+      }
+    },
+    {
+      "name": "R-nvim/cmp-r",
+      "owner": "R-nvim",
+      "repo": "cmp-r",
+      "loadOrder": 16,
+      "dependencies": {
+      },
+      "source_file": "extras.lang.r",
+      "is_core": false,
+      "version_info": {
+        "commit": "70bfe8f4c062acc10266e24825439c009a0b1b89",
+        "sha256": "1nf2r490c8gwdic3fhm4davprbczpinfpq5p6wja011zccaxbgn5",
+        "fetched_at": "2026-12-12T18:18:57Z"
       }
     },
     {
       "name": "RRethy/vim-illuminate",
       "owner": "RRethy",
       "repo": "vim-illuminate",
-      "loadOrder": 13,
+      "loadOrder": 17,
       "dependencies": {
       },
       "source_file": "extras.editor.illuminate",
@@ -257,7 +362,7 @@
       "name": "Saecki/crates.nvim",
       "owner": "Saecki",
       "repo": "crates.nvim",
-      "loadOrder": 14,
+      "loadOrder": 18,
       "dependencies": {
       },
       "source_file": "extras.lang.rust",
@@ -266,16 +371,16 @@
         "BufRead Cargo.toml"
       ],
       "version_info": {
-        "commit": "7039bc1d130e424232a7aa64ceddb170a154ff5b",
-        "sha256": "070m5fxln10bn6c4jixpvn6anasm5qr865fqjm42nbzrwi3px7y9",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "commit": "c5c50753e2b067b0a78eb96e6b3abccd960f7b8d",
+        "sha256": "060q2352vw801p21nzbqb40wya4b290nw7nwmvxsivai4s4vzghi",
+        "fetched_at": "2026-12-25T08:45:26Z"
       }
     },
     {
       "name": "SmiteshP/nvim-navic",
       "owner": "SmiteshP",
       "repo": "nvim-navic",
-      "loadOrder": 15,
+      "loadOrder": 19,
       "dependencies": {
       },
       "source_file": "extras.editor.navic",
@@ -288,10 +393,28 @@
       }
     },
     {
+      "name": "ThePrimeagen/harpoon",
+      "owner": "ThePrimeagen",
+      "repo": "harpoon",
+      "loadOrder": 20,
+      "dependencies": {
+      },
+      "source_file": "extras.editor.harpoon2",
+      "is_core": false,
+      "version_info": {
+        "commit": "87b1a3506211538f460786c23f98ec63ad9af4e5",
+        "lazyvim_version": "87b1a3506211538f460786c23f98ec63ad9af4e5",
+        "lazyvim_version_type": "commit",
+        "branch": "harpoon2",
+        "sha256": "1d6fbqs1813nyarw3a4lckw746szw9sbxn9kch6lnxk5qxa8y159",
+        "fetched_at": "2026-12-12T18:18:57Z"
+      }
+    },
+    {
       "name": "ThePrimeagen/refactoring.nvim",
       "owner": "ThePrimeagen",
       "repo": "refactoring.nvim",
-      "loadOrder": 16,
+      "loadOrder": 21,
       "dependencies": {
       },
       "source_file": "extras.editor.refactoring",
@@ -301,16 +424,46 @@
         "BufNewFile"
       ],
       "version_info": {
-        "commit": "ea18f97c58276e213736c9f0193f7aa4c690693e",
-        "sha256": "0pwxl2bknsc6cnpw4z99bpmq6nrmkvbhw3agfqcmzqkphqrakn7v",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "commit": "6eb1eaf0401a3c51a906a78f546aac4a41378b4c",
+        "sha256": "0chg35q5zlndg58gkfa7pafcchf1x7fmnyp6284zkvvd9hm7zw2y",
+        "fetched_at": "2026-12-25T08:45:26Z"
+      }
+    },
+    {
+      "name": "V13Axel/neotest-pest",
+      "owner": "V13Axel",
+      "repo": "neotest-pest",
+      "loadOrder": 22,
+      "dependencies": {
+      },
+      "source_file": "extras.lang.php",
+      "is_core": false,
+      "version_info": {
+        "commit": "3388a5f00001303020ce885e18007ccd1835212c",
+        "sha256": "0havrph3y4hjd4l39lcmp5jmn63dqpq5z71kcbsnyg7hbzrzv6q4",
+        "fetched_at": "2026-12-12T18:18:57Z"
+      }
+    },
+    {
+      "name": "abeldekat/cmp-mini-snippets",
+      "owner": "abeldekat",
+      "repo": "cmp-mini-snippets",
+      "loadOrder": 23,
+      "dependencies": {
+      },
+      "source_file": "extras.coding.mini-snippets",
+      "is_core": false,
+      "version_info": {
+        "commit": "582aea215ce2e65b880e0d23585c20863fbb7604",
+        "sha256": "0l38iyhydyvnvs5qlcwzsx4icqf183hf3nx6h90zds7kp33f2aw1",
+        "fetched_at": "2026-12-12T18:18:57Z"
       }
     },
     {
       "name": "ahmedkhalf/project.nvim",
       "owner": "ahmedkhalf",
       "repo": "project.nvim",
-      "loadOrder": 17,
+      "loadOrder": 24,
       "dependencies": {
       },
       "source_file": "extras.util.project",
@@ -326,7 +479,7 @@
       "name": "akinsho/bufferline.nvim",
       "owner": "akinsho",
       "repo": "bufferline.nvim",
-      "loadOrder": 18,
+      "loadOrder": 25,
       "dependencies": {
       },
       "source_file": "core.ui",
@@ -342,7 +495,7 @@
       "name": "alker0/chezmoi.vim",
       "owner": "alker0",
       "repo": "chezmoi.vim",
-      "loadOrder": 19,
+      "loadOrder": 26,
       "dependencies": {
       },
       "source_file": "extras.util.chezmoi",
@@ -358,56 +511,59 @@
       "owner": "andyg",
       "repo": "leap.nvim",
       "source_url": "https://codeberg.org/andyg/leap.nvim",
-      "loadOrder": 20,
+      "loadOrder": 27,
       "dependencies": {
       },
       "source_file": "extras.editor.leap",
       "is_core": false,
       "enabled": true,
       "version_info": {
-        "commit": "5af48b78f6c1310ab1f61131d785387faae4cdd4",
-        "sha256": "0vnbqc5n7654jq94rippfm45v38y4n28g6bpwnkhazkw9750yalx",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "commit": "dbf9da73d1c70716a674fe3aafd1afa51a11bd23",
+        "sha256": "1gbmaaxgcyadjy9131ii8x3s1clarb45vw4i9lsaspvhrahzfzy0",
+        "fetched_at": "2026-12-25T08:45:26Z"
       }
     },
     {
       "name": "b0o/SchemaStore.nvim",
       "owner": "b0o",
       "repo": "SchemaStore.nvim",
-      "loadOrder": 21,
+      "loadOrder": 28,
       "dependencies": {
       },
       "source_file": "extras.lang.json",
+      "extra_sources": [
+        "extras.lang.yaml"
+      ],
       "is_core": false,
       "lazy": true,
       "version_info": {
-        "commit": "abc95e13502ff3acbed151de97667174b2e4132d",
+        "commit": "87ec4dd1e6e2a1094dd8db01397772f880d416e4",
         "lazyvim_version_type": "version",
-        "sha256": "17n9lpmhdc8rw6jg62zca42anh4zzds21f49890ywi5qmwyq3r15",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "sha256": "0mfamw9hvfjkfkv86ahv1lxdz6p77m8xkjkgqpbv7sw2dv7553in",
+        "fetched_at": "2026-12-25T08:45:26Z"
       }
     },
     {
       "name": "catppuccin/nvim",
       "owner": "catppuccin",
       "repo": "nvim",
-      "loadOrder": 22,
+      "loadOrder": 29,
       "dependencies": {
       },
       "source_file": "core.colorscheme",
       "is_core": true,
       "lazy": true,
       "version_info": {
-        "commit": "edefef779ab08ce1a4a404713e3012b0d202bd35",
-        "sha256": "0vn6r4ircf32kqyjpa8jkgdmhsqhy5wb0ycyh80g141d9p4csm0i",
-        "fetched_at": "2026-09-09T07:12:27Z"
+        "commit": "0fc09c2756ba025daca0ade5134665cadd78c5c9",
+        "sha256": "0ns03dp9h9hlya0jaj7lczd8ialqchhn3a4ramar7mggrdjp6a68",
+        "fetched_at": "2026-12-25T08:45:26Z"
       }
     },
     {
       "name": "chomosuke/typst-preview.nvim",
       "owner": "chomosuke",
       "repo": "typst-preview.nvim",
-      "loadOrder": 23,
+      "loadOrder": 30,
       "dependencies": {
       },
       "source_file": "extras.lang.typst",
@@ -427,22 +583,22 @@
       "name": "coder/claudecode.nvim",
       "owner": "coder",
       "repo": "claudecode.nvim",
-      "loadOrder": 24,
+      "loadOrder": 31,
       "dependencies": {
       },
       "source_file": "extras.ai.claudecode",
       "is_core": false,
       "version_info": {
-        "commit": "6ad8e0fdbda84486f13f7f1fa4802942f4877f13",
-        "sha256": "1gv3xgap53f3m0hmyi8yy4hjjv88dcs5mq1m1czqgnkhg44946p5",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "commit": "d9ab81b9e21e15f26c6f31bb6b9dae37757a0efe",
+        "sha256": "1q3nqn9n733vlkh08m55yzf44wc7rw4yvjb4b71krgamcmf42rln",
+        "fetched_at": "2026-12-25T08:45:26Z"
       }
     },
     {
       "name": "danymat/neogen",
       "owner": "danymat",
       "repo": "neogen",
-      "loadOrder": 25,
+      "loadOrder": 32,
       "dependencies": {
       },
       "source_file": "extras.coding.neogen",
@@ -458,7 +614,7 @@
       "name": "dstein64/vim-startuptime",
       "owner": "dstein64",
       "repo": "vim-startuptime",
-      "loadOrder": 26,
+      "loadOrder": 33,
       "dependencies": {
       },
       "source_file": "extras.util.startuptime",
@@ -474,7 +630,7 @@
       "name": "folke/edgy.nvim",
       "owner": "folke",
       "repo": "edgy.nvim",
-      "loadOrder": 27,
+      "loadOrder": 34,
       "dependencies": {
       },
       "source_file": "extras.ui.edgy",
@@ -490,7 +646,7 @@
       "name": "folke/flash.nvim",
       "owner": "folke",
       "repo": "flash.nvim",
-      "loadOrder": 28,
+      "loadOrder": 35,
       "dependencies": {
       },
       "source_file": "core.editor",
@@ -506,25 +662,25 @@
       "name": "folke/lazy.nvim",
       "owner": "folke",
       "repo": "lazy.nvim",
-      "loadOrder": 29,
+      "loadOrder": 36,
       "dependencies": {
       },
       "source_file": "core.init",
       "is_core": true,
       "version_info": {
-        "commit": "85c7ff3711b730b4030d03144f6db6375044ae82",
+        "commit": "bd97f99410c0297f142a22fed82620876ac78a49",
         "lazyvim_version": "*",
         "lazyvim_version_type": "version",
-        "tag": "v11.17.5",
-        "sha256": "0hyh2dwh2ca7nf48cjsyrmbrnr1xyq530dsl4j6gl0fkg3i397l7",
-        "fetched_at": "2026-09-09T07:12:27Z"
+        "tag": "v11.17.6",
+        "sha256": "122y1c5vjh8m6x294mc1rdy1a5f998ni0ri6d86gajzl18a8c3lq",
+        "fetched_at": "2026-12-25T08:45:26Z"
       }
     },
     {
       "name": "folke/lazydev.nvim",
       "owner": "folke",
       "repo": "lazydev.nvim",
-      "loadOrder": 30,
+      "loadOrder": 37,
       "dependencies": {
       },
       "source_file": "core.coding",
@@ -532,16 +688,32 @@
       "cmd": "LazyDev",
       "ft": "lua",
       "version_info": {
-        "commit": "ff2cbcba459b637ec3fd165a2be59b7bbaeedf0d",
-        "sha256": "1x4wm8ldbjc09vajac2xb9312685hddanb2d5fkjwjkjsz03bj2f",
-        "fetched_at": "2026-04-02T17:28:07Z"
+        "commit": "0583847fc59842925555f133113fe920dbce07c8",
+        "sha256": "0ch9zlg12nvfp1zmqs6qfgwmbzphhvrxklm45568nfh0351hhds2",
+        "fetched_at": "2026-12-25T08:45:26Z"
+      }
+    },
+    {
+      "name": "folke/neoconf.nvim",
+      "owner": "folke",
+      "repo": "neoconf.nvim",
+      "loadOrder": 38,
+      "dependencies": {
+      },
+      "source_file": "extras.lsp.neoconf",
+      "is_core": false,
+      "cmd": "Neoconf",
+      "version_info": {
+        "commit": "06f66d9fc32221109d7b33fa72877839321fd594",
+        "sha256": "0idnjlphd3sa70zgcxblv7mgnjd8gfxky0qaplkj5q3manickdnz",
+        "fetched_at": "2026-12-25T08:45:26Z"
       }
     },
     {
       "name": "folke/noice.nvim",
       "owner": "folke",
       "repo": "noice.nvim",
-      "loadOrder": 31,
+      "loadOrder": 39,
       "dependencies": {
       },
       "source_file": "core.ui",
@@ -557,7 +729,7 @@
       "name": "folke/persistence.nvim",
       "owner": "folke",
       "repo": "persistence.nvim",
-      "loadOrder": 32,
+      "loadOrder": 40,
       "dependencies": {
       },
       "source_file": "core.util",
@@ -570,10 +742,25 @@
       }
     },
     {
+      "name": "folke/sidekick.nvim",
+      "owner": "folke",
+      "repo": "sidekick.nvim",
+      "loadOrder": 41,
+      "dependencies": {
+      },
+      "source_file": "extras.ai.sidekick",
+      "is_core": false,
+      "version_info": {
+        "commit": "1766d2d4e34613cfa32c805f4e3a0566e99de387",
+        "sha256": "0qih261fd40i7brbnk6w4bb6f0j5bbhin5bwxjbhifxfjy50fjbg",
+        "fetched_at": "2026-12-25T08:45:26Z"
+      }
+    },
+    {
       "name": "folke/snacks.nvim",
       "owner": "folke",
       "repo": "snacks.nvim",
-      "loadOrder": 33,
+      "loadOrder": 42,
       "dependencies": {
       },
       "source_file": "core.init",
@@ -581,16 +768,16 @@
       "lazy": false,
       "priority": 1000,
       "version_info": {
-        "commit": "882c996cf28183f4d63640de0b4c02ec886d01f2",
-        "sha256": "14hhnbivyqmvkj42iccjlqq6484s7i0bmazpcxq976974y61fkc1",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "f0b53692ffae53647b2cfd2627e8d9254994fa04",
+        "sha256": "0bnjiyw9fcrs5534ki2hxhwj6wxkzq08vbj4y3149jl3l2f2jw4i",
+        "fetched_at": "2026-12-25T08:45:26Z"
       }
     },
     {
       "name": "folke/todo-comments.nvim",
       "owner": "folke",
       "repo": "todo-comments.nvim",
-      "loadOrder": 34,
+      "loadOrder": 43,
       "dependencies": {
       },
       "source_file": "core.editor",
@@ -610,23 +797,23 @@
       "name": "folke/tokyonight.nvim",
       "owner": "folke",
       "repo": "tokyonight.nvim",
-      "loadOrder": 35,
+      "loadOrder": 44,
       "dependencies": {
       },
       "source_file": "core.colorscheme",
       "is_core": true,
       "lazy": true,
       "version_info": {
-        "commit": "cdc07ac78467a233fd62c493de29a17e0cf2b2b6",
-        "sha256": "0kc1l1i7d8fsgq1snpzxjdmp4lp7h6mccp83zzn1w35vwxd93n3b",
-        "fetched_at": "2026-04-02T17:28:07Z"
+        "commit": "590951094a8f0b422b17c45788500fd719de86aa",
+        "sha256": "0hvm38ydsrmlzxbnwghzc1ij5q8lhvr7ggh17fzmz8f3hwj4njfw",
+        "fetched_at": "2026-12-25T08:45:26Z"
       }
     },
     {
       "name": "folke/trouble.nvim",
       "owner": "folke",
       "repo": "trouble.nvim",
-      "loadOrder": 36,
+      "loadOrder": 45,
       "dependencies": {
       },
       "source_file": "core.editor",
@@ -635,16 +822,16 @@
         "Trouble"
       ],
       "version_info": {
-        "commit": "bd67efe408d4816e25e8491cc5ad4088e708a69a",
-        "sha256": "0cpwraxfvhnw0lvq26w58s15ynzyah9xn26bqn41acyi7ddclkz9",
-        "fetched_at": "2025-11-02T16:46:47Z"
+        "commit": "2013559c707ee997a205b29fb21cdde058bb9ad7",
+        "sha256": "162a9h5agf54rcyqx8p4ldbf31sj5afc6h7adz7hchwrn7pcl0l8",
+        "fetched_at": "2026-12-11T17:49:56Z"
       }
     },
     {
       "name": "folke/ts-comments.nvim",
       "owner": "folke",
       "repo": "ts-comments.nvim",
-      "loadOrder": 37,
+      "loadOrder": 46,
       "dependencies": {
       },
       "source_file": "core.coding",
@@ -660,7 +847,7 @@
       "name": "folke/which-key.nvim",
       "owner": "folke",
       "repo": "which-key.nvim",
-      "loadOrder": 38,
+      "loadOrder": 47,
       "dependencies": {
       },
       "source_file": "core.editor",
@@ -673,10 +860,57 @@
       }
     },
     {
+      "name": "fredrikaverpil/neotest-golang",
+      "owner": "fredrikaverpil",
+      "repo": "neotest-golang",
+      "loadOrder": 48,
+      "dependencies": {
+      },
+      "source_file": "extras.lang.go",
+      "is_core": false,
+      "version_info": {
+        "commit": "328186b65409afc85412295e7583537d75003ece",
+        "sha256": "162dp2hqmw0mbgw28fb15qkwmdzsqr3sjnlkpyi53q0wqgw2bp0y",
+        "fetched_at": "2026-12-12T18:18:57Z"
+      }
+    },
+    {
+      "name": "garymjr/nvim-snippets",
+      "owner": "garymjr",
+      "repo": "nvim-snippets",
+      "loadOrder": 49,
+      "dependencies": [
+        "rafamadriz/friendly-snippets"
+      ],
+      "source_file": "extras.coding.nvim-cmp",
+      "is_core": false,
+      "version_info": {
+        "commit": "56b4052f71220144689caaa2e5b66222ba5661eb",
+        "sha256": "0a7s5rz3w8mm5gsq42g418rdhlas5ga3q5w81jix81xwkalllg6l",
+        "fetched_at": "2026-12-12T18:18:57Z"
+      }
+    },
+    {
+      "name": "gbprod/yanky.nvim",
+      "owner": "gbprod",
+      "repo": "yanky.nvim",
+      "loadOrder": 50,
+      "dependencies": {
+      },
+      "source_file": "extras.coding.yanky",
+      "is_core": false,
+      "event": "LazyFile",
+      "version_info": {
+        "commit": "edcbe0f6d693b9e7860626094f886a2d79cfe63b",
+        "sha256": "1x00qg82p7sw3yzx176xh1s0f7fk5rcsvscay0w3q83iakl8drdc",
+        "fetched_at": "2026-12-12T18:18:57Z"
+      }
+    },
+    {
       "name": "goolord/alpha-nvim",
       "owner": "goolord",
       "repo": "alpha-nvim",
-      "loadOrder": 39,
+      "loadOrder": 51,
       "dependencies": {
       },
       "source_file": "extras.ui.alpha",
@@ -684,36 +918,82 @@
       "event": "VimEnter",
       "enabled": true,
       "version_info": {
-        "commit": "4ba26e41990c11620c96c0e1cff20eab65efde4a",
-        "sha256": "0f1jbzfg20rj2fvjvy8qxj7f1jsf7jnb56g01fh6azss78yr2z2p",
-        "fetched_at": "2026-09-09T07:12:27Z"
+        "commit": "764cb9e230ac64c22074085a89dfc2b59ef42ea0",
+        "sha256": "151l4z4vishxq8v4s0vxvx041f5j1zncyj1a9jlmnk6vi551k6zz",
+        "fetched_at": "2026-12-11T17:49:56Z"
       }
     },
     {
       "name": "hedyhli/outline.nvim",
       "owner": "hedyhli",
       "repo": "outline.nvim",
-      "loadOrder": 40,
+      "loadOrder": 52,
       "dependencies": {
       },
       "source_file": "extras.editor.outline",
       "is_core": false,
       "cmd": "Outline",
       "version_info": {
-        "commit": "6f95d46ff1d128fd4e6ec77f660caec6ad40a122",
-        "sha256": "00dxi6wh0jmibw8qr1s7yzky750w4i05lv6pf02zfxdax1n4r1x3",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "commit": "3d99c3b371f2f833d9a46a312b78408e1edeb0c1",
+        "sha256": "1kcxl3hznbmwm610hnn2m1cggkiqbispf30s97nadisx3z3fwksk",
+        "fetched_at": "2026-12-25T08:45:26Z"
+      }
+    },
+    {
+      "name": "hrsh7th/cmp-buffer",
+      "owner": "hrsh7th",
+      "repo": "cmp-buffer",
+      "loadOrder": 53,
+      "dependencies": {
+      },
+      "source_file": "extras.coding.nvim-cmp",
+      "is_core": false,
+      "version_info": {
+        "commit": "b74fab3656eea9de20a9b8116afa3cfc4ec09657",
+        "sha256": "1cwx8ky74633y0bmqmvq1lqzmphadnhzmhzkddl3hpb7rgn18vkl",
+        "fetched_at": "2026-12-12T18:18:57Z"
+      }
+    },
+    {
+      "name": "hrsh7th/cmp-nvim-lsp",
+      "owner": "hrsh7th",
+      "repo": "cmp-nvim-lsp",
+      "loadOrder": 54,
+      "dependencies": {
+      },
+      "source_file": "extras.coding.nvim-cmp",
+      "is_core": false,
+      "version_info": {
+        "commit": "cd4ee08a988deb47ac3726f418fb27fe1a95729d",
+        "sha256": "1i40g1kdxs04nvwjijq20ykf23bfikkyp7j13xv0ycfj597g1q0f",
+        "fetched_at": "2026-12-12T18:18:57Z"
+      }
+    },
+    {
+      "name": "hrsh7th/cmp-path",
+      "owner": "hrsh7th",
+      "repo": "cmp-path",
+      "loadOrder": 55,
+      "dependencies": {
+      },
+      "source_file": "extras.coding.nvim-cmp",
+      "is_core": false,
+      "version_info": {
+        "commit": "c642487086dbd9a93160e1679a1327be111cbc25",
+        "sha256": "0p6rc6bv68qz0pd200f8ayg8313sjik4rsc6d9xllyjn5pdmv13v",
+        "fetched_at": "2026-12-12T18:18:57Z"
       }
     },
     {
       "name": "hrsh7th/nvim-cmp",
       "owner": "hrsh7th",
       "repo": "nvim-cmp",
-      "loadOrder": 41,
+      "loadOrder": 56,
       "dependencies": [
         "hrsh7th/cmp-nvim-lsp",
         "hrsh7th/cmp-buffer",
-        "hrsh7th/cmp-path"
+        "hrsh7th/cmp-path",
+        "garymjr/nvim-snippets"
       ],
       "source_file": "extras.coding.nvim-cmp",
       "is_core": false,
@@ -729,7 +1009,7 @@
       "name": "iamcco/markdown-preview.nvim",
       "owner": "iamcco",
       "repo": "markdown-preview.nvim",
-      "loadOrder": 42,
+      "loadOrder": 57,
       "dependencies": {
       },
       "source_file": "extras.lang.markdown",
@@ -746,10 +1026,26 @@
       }
     },
     {
+      "name": "ibhagwan/fzf-lua",
+      "owner": "ibhagwan",
+      "repo": "fzf-lua",
+      "loadOrder": 58,
+      "dependencies": {
+      },
+      "source_file": "extras.editor.fzf",
+      "is_core": false,
+      "cmd": "FzfLua",
+      "version_info": {
+        "commit": "eabc3960f3b6748f4d799ab7d5774538b5150f4c",
+        "sha256": "1fzx43989j7r3avy2llhl695x21p3pd2j42d8is3ac3mqhk5lpdg",
+        "fetched_at": "2026-12-25T08:45:26Z"
+      }
+    },
+    {
       "name": "jay-babu/mason-nvim-dap.nvim",
       "owner": "jay-babu",
       "repo": "mason-nvim-dap.nvim",
-      "loadOrder": 43,
+      "loadOrder": 59,
       "dependencies": [
         "mason-org/mason.nvim"
       ],
@@ -766,10 +1062,40 @@
       }
     },
     {
+      "name": "jbyuki/one-small-step-for-vimkind",
+      "owner": "jbyuki",
+      "repo": "one-small-step-for-vimkind",
+      "loadOrder": 60,
+      "dependencies": {
+      },
+      "source_file": "extras.dap.nlua",
+      "is_core": false,
+      "version_info": {
+        "commit": "1af6ffb9b5229a856e8090fa2f690e0931a5aace",
+        "sha256": "04lgl48sms7q3xfk8z0d0dkh4hs4x8x82g0nln57v17wqy08vb12",
+        "fetched_at": "2026-12-12T18:18:57Z"
+      }
+    },
+    {
+      "name": "jfpedroza/neotest-elixir",
+      "owner": "jfpedroza",
+      "repo": "neotest-elixir",
+      "loadOrder": 61,
+      "dependencies": {
+      },
+      "source_file": "extras.lang.elixir",
+      "is_core": false,
+      "version_info": {
+        "commit": "a242aebeaa6997c1c149138ff77f6cacbe33b6fc",
+        "sha256": "0dfz6x0yc9pd8z2irc3dwbvd64zs35rwnllbdp88c6k4fnkyjjr1",
+        "fetched_at": "2026-12-12T18:18:57Z"
+      }
+    },
+    {
       "name": "julienvincent/nvim-paredit",
       "owner": "julienvincent",
       "repo": "nvim-paredit",
-      "loadOrder": 44,
+      "loadOrder": 62,
       "dependencies": {
       },
       "source_file": "extras.lang.clojure",
@@ -782,10 +1108,25 @@
       }
     },
     {
+      "name": "kdheepak/cmp-latex-symbols",
+      "owner": "kdheepak",
+      "repo": "cmp-latex-symbols",
+      "loadOrder": 63,
+      "dependencies": {
+      },
+      "source_file": "extras.lang.julia",
+      "is_core": false,
+      "version_info": {
+        "commit": "0f8a9539f4c1c8fcf3b5244866b07b9d07282fa2",
+        "sha256": "1193kqhy066104sdlwxinvm97liiiw9ac3m1hryx6kv8vwhjz47p",
+        "fetched_at": "2026-12-12T18:18:57Z"
+      }
+    },
+    {
       "name": "kristijanhusak/vim-dadbod-completion",
       "owner": "kristijanhusak",
       "repo": "vim-dadbod-completion",
-      "loadOrder": 45,
+      "loadOrder": 64,
       "dependencies": {
       },
       "source_file": "extras.lang.sql",
@@ -805,7 +1146,7 @@
       "name": "kristijanhusak/vim-dadbod-ui",
       "owner": "kristijanhusak",
       "repo": "vim-dadbod-ui",
-      "loadOrder": 46,
+      "loadOrder": 65,
       "dependencies": {
       },
       "source_file": "extras.lang.sql",
@@ -817,16 +1158,31 @@
         "DBUIFindBuffer"
       ],
       "version_info": {
-        "commit": "afd07819d8efcefc3317205b855ad4e3513b0011",
-        "sha256": "0nzcslzzsjx8im9b3xcxszjfl1w67lnx61pfcjnfblhcfllml8wg",
-        "fetched_at": "2026-09-09T07:12:27Z"
+        "commit": "1edcd6540ef1b248909734d48db05ed902666d93",
+        "sha256": "1rhz0wg9xkknl5zfjix0skw3h0s8g0ydh5dach1v7641mafmr5fc",
+        "fetched_at": "2026-12-25T08:45:26Z"
+      }
+    },
+    {
+      "name": "lawrence-laz/neotest-zig",
+      "owner": "lawrence-laz",
+      "repo": "neotest-zig",
+      "loadOrder": 66,
+      "dependencies": {
+      },
+      "source_file": "extras.lang.zig",
+      "is_core": false,
+      "version_info": {
+        "commit": "de63f3b9a182d374d2e71cf44385326682ec90e7",
+        "sha256": "0bjqpxz6fa4m4gsx8qnkxy99r573hyhwj0d079m4wrg43n9n6vcx",
+        "fetched_at": "2026-12-12T18:18:57Z"
       }
     },
     {
       "name": "ldelossa/gh.nvim",
       "owner": "ldelossa",
       "repo": "gh.nvim",
-      "loadOrder": 47,
+      "loadOrder": 67,
       "dependencies": {
       },
       "source_file": "extras.util.gh",
@@ -841,7 +1197,7 @@
       "name": "ldelossa/litee.nvim",
       "owner": "ldelossa",
       "repo": "litee.nvim",
-      "loadOrder": 48,
+      "loadOrder": 68,
       "dependencies": {
       },
       "source_file": "extras.util.gh",
@@ -854,26 +1210,41 @@
       }
     },
     {
+      "name": "leoluz/nvim-dap-go",
+      "owner": "leoluz",
+      "repo": "nvim-dap-go",
+      "loadOrder": 69,
+      "dependencies": {
+      },
+      "source_file": "extras.lang.go",
+      "is_core": false,
+      "version_info": {
+        "commit": "b4421153ead5d726603b02743ea40cf26a51ed5f",
+        "sha256": "02i2b6w4ashkx1vnj8bclnlpnjzn2ahakq5vw6hcj04ydn4n83y2",
+        "fetched_at": "2026-12-12T18:18:57Z"
+      }
+    },
+    {
       "name": "lervag/vimtex",
       "owner": "lervag",
       "repo": "vimtex",
-      "loadOrder": 49,
+      "loadOrder": 70,
       "dependencies": {
       },
       "source_file": "extras.lang.tex",
       "is_core": false,
       "lazy": false,
       "version_info": {
-        "commit": "90cd6619728df9f6161e5691ac247f0fe3437462",
-        "sha256": "16h1qidbvyych59jw8dq45v98mq8rcfddq6kvkykz4m76hg6g4sb",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "commit": "c89139506868a121ef86757b3087970a0af4fa8c",
+        "sha256": "18sfpbdvnxjl2zggryqakkw9mwcbyaxhw0m7c3qsb6l88mc0v36j",
+        "fetched_at": "2026-12-25T08:45:26Z"
       }
     },
     {
       "name": "lewis6991/async.nvim",
       "owner": "lewis6991",
       "repo": "async.nvim",
-      "loadOrder": 50,
+      "loadOrder": 71,
       "dependencies": {
       },
       "source_file": "extras.editor.refactoring",
@@ -889,23 +1260,23 @@
       "name": "lewis6991/gitsigns.nvim",
       "owner": "lewis6991",
       "repo": "gitsigns.nvim",
-      "loadOrder": 51,
+      "loadOrder": 72,
       "dependencies": {
       },
       "source_file": "core.editor",
       "is_core": true,
       "event": "LazyFile",
       "version_info": {
-        "commit": "c0862d382a35b7b45757d8d151a6a634c09bf3ce",
-        "sha256": "0q9lx1m5s4awmx2fdv20f0l5k21bac2251gnwhamz5z868g4d2vk",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "commit": "af9d944f1975414b5642cc189fb80af65f04d547",
+        "sha256": "0wmf087m0y31x4ajsbcc4yly7c9vf7ih35gfk4m4xidi46pl03rs",
+        "fetched_at": "2026-12-25T08:45:26Z"
       }
     },
     {
       "name": "linux-cultist/venv-selector.nvim",
       "owner": "linux-cultist",
       "repo": "venv-selector.nvim",
-      "loadOrder": 52,
+      "loadOrder": 73,
       "dependencies": {
       },
       "source_file": "extras.lang.python",
@@ -922,23 +1293,23 @@
       "name": "lukas-reineke/indent-blankline.nvim",
       "owner": "lukas-reineke",
       "repo": "indent-blankline.nvim",
-      "loadOrder": 53,
+      "loadOrder": 74,
       "dependencies": {
       },
       "source_file": "extras.ui.indent-blankline",
       "is_core": false,
       "event": "LazyFile",
       "version_info": {
-        "commit": "f1e186e44d3b7f9ae918008e2c28ce37c6023d2d",
-        "sha256": "0g3ki4cgh7ibv74gdxanmjfdv961qzimqlh1dv17z9k04mgdlp5x",
-        "fetched_at": "2026-09-09T07:12:27Z"
+        "commit": "241f445e6b6e71880a5c535d450e36d9e85c9f61",
+        "sha256": "0h3x9gc3mlqv9wfxyl8kxvwl79g1m81r87xzlxm7q8ak575fxy2c",
+        "fetched_at": "2026-12-11T17:49:56Z"
       }
     },
     {
       "name": "m00qek/baleia.nvim",
       "owner": "m00qek",
       "repo": "baleia.nvim",
-      "loadOrder": 54,
+      "loadOrder": 75,
       "dependencies": {
       },
       "source_file": "extras.lang.clojure",
@@ -953,7 +1324,7 @@
       "name": "mason-org/mason-lspconfig.nvim",
       "owner": "mason-org",
       "repo": "mason-lspconfig.nvim",
-      "loadOrder": 55,
+      "loadOrder": 76,
       "dependencies": {
       },
       "source_file": "core.lsp",
@@ -968,7 +1339,7 @@
       "name": "mason-org/mason.nvim",
       "owner": "mason-org",
       "repo": "mason.nvim",
-      "loadOrder": 56,
+      "loadOrder": 77,
       "dependencies": {
       },
       "source_file": "core.formatting",
@@ -983,7 +1354,7 @@
       "name": "mfussenegger/nvim-ansible",
       "owner": "mfussenegger",
       "repo": "nvim-ansible",
-      "loadOrder": 57,
+      "loadOrder": 78,
       "dependencies": {
       },
       "source_file": "extras.lang.ansible",
@@ -992,33 +1363,52 @@
         "yaml"
       ],
       "version_info": {
-        "commit": "c7f595d568b588942d4d0c37b5cd6cae3764a148",
-        "sha256": "0daik1h8vr6i4nbr7bswkjq3r9br5ajxgk6ii5b4n5yg8bbpljk2",
-        "fetched_at": "2026-03-06T19:13:16Z"
+        "commit": "8bd3df762669ea31bc81d66f1afb1420cbaa939b",
+        "sha256": "1fx9j4x1gyxylcc1kzws6075cilcbsxk73nmjhly66aipf9z6xzw",
+        "fetched_at": "2026-12-11T17:49:56Z"
       }
     },
     {
       "name": "mfussenegger/nvim-dap",
       "owner": "mfussenegger",
       "repo": "nvim-dap",
-      "loadOrder": 58,
+      "loadOrder": 79,
       "dependencies": [
         "rcarriga/nvim-dap-ui",
-        "theHamsta/nvim-dap-virtual-text"
+        "theHamsta/nvim-dap-virtual-text",
+        "jbyuki/one-small-step-for-vimkind"
       ],
       "source_file": "extras.dap.core",
+      "extra_sources": [
+        "extras.dap.nlua"
+      ],
       "is_core": false,
       "version_info": {
-        "commit": "cfa2d58f4537aca6ca83e2de1a0d9f1491121264",
-        "sha256": "07z37bzfm0zw4bvjx1jvmll14d7jg94bwkbh1mfvgmlrr4pq8gpm",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "commit": "844fb68fb8716fb85e68e133668f4f195ac7aa5f",
+        "sha256": "0bg2j5ny7ffsipw9pqanqy4ahwgcw8lkgvkx329swb88q1nbjb1n",
+        "fetched_at": "2026-12-11T17:49:56Z"
+      }
+    },
+    {
+      "name": "mfussenegger/nvim-dap-python",
+      "owner": "mfussenegger",
+      "repo": "nvim-dap-python",
+      "loadOrder": 80,
+      "dependencies": {
+      },
+      "source_file": "extras.lang.python",
+      "is_core": false,
+      "version_info": {
+        "commit": "1808458eba2b18f178f990e01376941a42c7f93b",
+        "sha256": "1d8lghcdv9x5kj85nq6fifq44whyxhvyv99c6zwax30gcdifi8xa",
+        "fetched_at": "2026-12-12T18:18:57Z"
       }
     },
     {
       "name": "mfussenegger/nvim-jdtls",
       "owner": "mfussenegger",
       "repo": "nvim-jdtls",
-      "loadOrder": 59,
+      "loadOrder": 81,
       "dependencies": [
         "folke/which-key.nvim"
       ],
@@ -1037,23 +1427,39 @@
       "name": "mfussenegger/nvim-lint",
       "owner": "mfussenegger",
       "repo": "nvim-lint",
-      "loadOrder": 60,
+      "loadOrder": 82,
       "dependencies": {
       },
       "source_file": "core.linting",
       "is_core": true,
       "event": "LazyFile",
       "version_info": {
-        "commit": "6bf29b9dbdad60b38b489b23309c22ba6d4c915a",
-        "sha256": "1i475rpwnf806xrmlh7w4nvaczarmcsakhj2fp0hmcrl6pcdph1p",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "commit": "232133d6aac0863e839abd81260c37da4c03f051",
+        "sha256": "11djg2b84rxdmd9df6hphlgfzq4ywslfpx32hm60sixwwqml6dy0",
+        "fetched_at": "2026-12-25T08:45:26Z"
+      }
+    },
+    {
+      "name": "mistweaverco/kulala.nvim",
+      "owner": "mistweaverco",
+      "repo": "kulala.nvim",
+      "loadOrder": 83,
+      "dependencies": {
+      },
+      "source_file": "extras.util.rest",
+      "is_core": false,
+      "ft": "http",
+      "version_info": {
+        "commit": "0ed96c85dd6f43ded4735eaaa8f6fd1239bca8c0",
+        "sha256": "18w7v2qdyr4i7dj9lypwcl6xywyb93yy7vzqx34f2dc0n971nxil",
+        "fetched_at": "2026-12-25T08:45:26Z"
       }
     },
     {
       "name": "monaqa/dial.nvim",
       "owner": "monaqa",
       "repo": "dial.nvim",
-      "loadOrder": 61,
+      "loadOrder": 84,
       "dependencies": {
       },
       "source_file": "extras.editor.dial",
@@ -1068,7 +1474,7 @@
       "name": "mrcjkb/haskell-snippets.nvim",
       "owner": "mrcjkb",
       "repo": "haskell-snippets.nvim",
-      "loadOrder": 62,
+      "loadOrder": 85,
       "dependencies": [
         "L3MON4D3/LuaSnip"
       ],
@@ -1081,16 +1487,16 @@
         "cabalproject"
       ],
       "version_info": {
-        "commit": "c85f8e3b788b1cafcdad758c38afecf73d5cd242",
-        "sha256": "007wva0wqvmvhwvhd89rp43q9abb5ls2bl9f0r2q25z5m8vaahvy",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "commit": "00af8a07e755da8e42e0d9142f30e9eb927af203",
+        "sha256": "0hy9msj5kv309gidrsb1ynsmfbdm4d5f5rygjpy1xhrcdmj53mw3",
+        "fetched_at": "2026-12-11T17:49:56Z"
       }
     },
     {
       "name": "mrcjkb/haskell-tools.nvim",
       "owner": "mrcjkb",
       "repo": "haskell-tools.nvim",
-      "loadOrder": 63,
+      "loadOrder": 86,
       "dependencies": {
       },
       "source_file": "extras.lang.haskell",
@@ -1102,17 +1508,32 @@
         "cabalproject"
       ],
       "version_info": {
-        "commit": "702684530359342aea6b64dc2e9e36404d2b02e2",
+        "commit": "10c6103fd74418b774668533fc47a8650c833475",
         "lazyvim_version_type": "version",
-        "sha256": "1gjyyfns5176gzjcrc5n121apbw66iif6xf6wjkdkhnnnml19j0n",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "sha256": "14xrwl0cqqc8iw7yld4cy8751h048yvcavxmh714vgl2jgsq5a1x",
+        "fetched_at": "2026-12-25T08:45:26Z"
+      }
+    },
+    {
+      "name": "mrcjkb/neotest-haskell",
+      "owner": "mrcjkb",
+      "repo": "neotest-haskell",
+      "loadOrder": 87,
+      "dependencies": {
+      },
+      "source_file": "extras.lang.haskell",
+      "is_core": false,
+      "version_info": {
+        "commit": "f542c3caf74df7bc8c1624a983c019a9a0653804",
+        "sha256": "1rc0ydk5p1qk96dc3k19ws8cijcnc1svc1vs7k7livxhz8djvmq0",
+        "fetched_at": "2026-12-25T08:45:26Z"
       }
     },
     {
       "name": "mrcjkb/rustaceanvim",
       "owner": "mrcjkb",
       "repo": "rustaceanvim",
-      "loadOrder": 64,
+      "loadOrder": 88,
       "dependencies": {
       },
       "source_file": "extras.lang.rust",
@@ -1121,16 +1542,16 @@
         "rust"
       ],
       "version_info": {
-        "commit": "e505aadad1a57d8d96b9fe5ce2bc0e5005264c48",
-        "sha256": "19ddrsy9xxj1jmhycgql7y5k8y16rwmzfbyiqb94wmdwhf69i075",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "commit": "ce7e59ad0f7b549cf92560a732e84c7ce7207bfb",
+        "sha256": "1fdbsmp5g7qnzg7mf6ry49xfbd27dill01mcr96xcyaswbh5h43z",
+        "fetched_at": "2026-12-25T08:45:26Z"
       }
     },
     {
       "name": "neovim/nvim-lspconfig",
       "owner": "neovim",
       "repo": "nvim-lspconfig",
-      "loadOrder": 65,
+      "loadOrder": 89,
       "dependencies": [
         "mason-org/mason.nvim",
         "mason-org/mason-lspconfig.nvim"
@@ -1142,16 +1563,16 @@
         "BufNewFile"
       ],
       "version_info": {
-        "commit": "4648fd8ba5c678d7e2db75ae44ffac269bb589d8",
-        "sha256": "1p7c4g34v0myv7pkycgbyxq3jdy7y09393ik8fbapfc48641cb0p",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "commit": "7a253809d86cb404ca0d9047882fef8f5254350e",
+        "sha256": "0avnnz7lh4147lq1k6lj1iibnpfx7flii59wx4qv8rj8gawf8k7s",
+        "fetched_at": "2026-12-25T08:45:26Z"
       }
     },
     {
       "name": "nvim-lua/plenary.nvim",
       "owner": "nvim-lua",
       "repo": "plenary.nvim",
-      "loadOrder": 66,
+      "loadOrder": 90,
       "dependencies": {
       },
       "source_file": "core.util",
@@ -1167,7 +1588,7 @@
       "name": "nvim-lualine/lualine.nvim",
       "owner": "nvim-lualine",
       "repo": "lualine.nvim",
-      "loadOrder": 67,
+      "loadOrder": 91,
       "dependencies": {
       },
       "source_file": "core.ui",
@@ -1183,7 +1604,7 @@
       "name": "nvim-mini/mini.ai",
       "owner": "nvim-mini",
       "repo": "mini.ai",
-      "loadOrder": 68,
+      "loadOrder": 92,
       "dependencies": {
       },
       "multiModule": {
@@ -1204,7 +1625,7 @@
       "name": "nvim-mini/mini.animate",
       "owner": "nvim-mini",
       "repo": "mini.animate",
-      "loadOrder": 69,
+      "loadOrder": 93,
       "dependencies": {
       },
       "source_file": "extras.ui.mini-animate",
@@ -1220,7 +1641,7 @@
       "name": "nvim-mini/mini.comment",
       "owner": "nvim-mini",
       "repo": "mini.comment",
-      "loadOrder": 70,
+      "loadOrder": 94,
       "dependencies": {
       },
       "multiModule": {
@@ -1241,7 +1662,7 @@
       "name": "nvim-mini/mini.diff",
       "owner": "nvim-mini",
       "repo": "mini.diff",
-      "loadOrder": 71,
+      "loadOrder": 95,
       "dependencies": {
       },
       "multiModule": {
@@ -1253,31 +1674,31 @@
       "is_core": false,
       "event": "VeryLazy",
       "version_info": {
-        "commit": "f527407247245d121ca65d539d7a8a3686938915",
-        "sha256": "1j9djcww42r7680grpgbym8j54rh0425wbrqanap9gyrg6831lxg",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "commit": "92385df93f81a0934e50c03615865041bc074b28",
+        "sha256": "1ziqhw36npqhalrfaw676wc5j092jycw0cdplrvhsv30gqz87is4",
+        "fetched_at": "2026-12-11T17:49:56Z"
       }
     },
     {
       "name": "nvim-mini/mini.files",
       "owner": "nvim-mini",
       "repo": "mini.files",
-      "loadOrder": 72,
+      "loadOrder": 96,
       "dependencies": {
       },
       "source_file": "extras.editor.mini-files",
       "is_core": false,
       "version_info": {
-        "commit": "9898bee3b9004a3adf1b0c1b6ba984eae87082c2",
-        "sha256": "1g2qa9mhyidb9bk1dapkdgb958pys7xhqyka11p2x3j7akqcsygf",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "commit": "bf671396edd8b462c98044376582bb3a2ce79a80",
+        "sha256": "1y698v3mhr2422p4b5b08pa7s6zlm7pzr2n4i8ffhx9s4rwwlvhv",
+        "fetched_at": "2026-12-11T17:49:56Z"
       }
     },
     {
       "name": "nvim-mini/mini.hipatterns",
       "owner": "nvim-mini",
       "repo": "mini.hipatterns",
-      "loadOrder": 73,
+      "loadOrder": 97,
       "dependencies": {
       },
       "source_file": "extras.util.mini-hipatterns",
@@ -1293,7 +1714,7 @@
       "name": "nvim-mini/mini.icons",
       "owner": "nvim-mini",
       "repo": "mini.icons",
-      "loadOrder": 74,
+      "loadOrder": 98,
       "dependencies": {
       },
       "multiModule": {
@@ -1314,7 +1735,7 @@
       "name": "nvim-mini/mini.indentscope",
       "owner": "nvim-mini",
       "repo": "mini.indentscope",
-      "loadOrder": 75,
+      "loadOrder": 99,
       "dependencies": {
       },
       "multiModule": {
@@ -1336,7 +1757,7 @@
       "name": "nvim-mini/mini.move",
       "owner": "nvim-mini",
       "repo": "mini.move",
-      "loadOrder": 76,
+      "loadOrder": 100,
       "dependencies": {
       },
       "multiModule": {
@@ -1357,7 +1778,7 @@
       "name": "nvim-mini/mini.pairs",
       "owner": "nvim-mini",
       "repo": "mini.pairs",
-      "loadOrder": 77,
+      "loadOrder": 101,
       "dependencies": {
       },
       "multiModule": {
@@ -1378,7 +1799,7 @@
       "name": "nvim-mini/mini.snippets",
       "owner": "nvim-mini",
       "repo": "mini.snippets",
-      "loadOrder": 78,
+      "loadOrder": 102,
       "dependencies": [
         "rafamadriz/friendly-snippets"
       ],
@@ -1395,7 +1816,7 @@
       "name": "nvim-mini/mini.starter",
       "owner": "nvim-mini",
       "repo": "mini.starter",
-      "loadOrder": 79,
+      "loadOrder": 103,
       "dependencies": {
       },
       "multiModule": {
@@ -1407,17 +1828,17 @@
       "is_core": false,
       "event": "VimEnter",
       "version_info": {
-        "commit": "f223d4a4e05d57d09950d36dcca207413d809af3",
+        "commit": "6bf56c3c2f964917fbdd208bd5ef9fac1a2a644f",
         "lazyvim_version_type": "version",
-        "sha256": "0hlvyd62xd2m8k93s4p8cj4hd5pqm8040ifqhzfpq3qx5bac8bhh",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "sha256": "0qghn39bsp3k9jhplhq414lji17a0idxc8kpgm30l4cqqnlm0114",
+        "fetched_at": "2026-12-11T17:49:56Z"
       }
     },
     {
       "name": "nvim-mini/mini.surround",
       "owner": "nvim-mini",
       "repo": "mini.surround",
-      "loadOrder": 80,
+      "loadOrder": 104,
       "dependencies": {
       },
       "multiModule": {
@@ -1437,23 +1858,23 @@
       "name": "nvim-neo-tree/neo-tree.nvim",
       "owner": "nvim-neo-tree",
       "repo": "neo-tree.nvim",
-      "loadOrder": 81,
+      "loadOrder": 105,
       "dependencies": {
       },
       "source_file": "extras.editor.neo-tree",
       "is_core": false,
       "cmd": "Neotree",
       "version_info": {
-        "commit": "760d9701953ad2b0277fe9776ba99bb011ecac2b",
-        "sha256": "0y0icf03yf097jr1ridmfvmp86l5vg36xd2d0i8783cnyydknw3g",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "commit": "0375b1b63cf86310840abe85cd55aa2a4317bba3",
+        "sha256": "0w59xinvnz3k2zd0p9bkwi5lpnmfrf3z9psscfgp27imd1nmqfx4",
+        "fetched_at": "2026-12-25T08:45:26Z"
       }
     },
     {
       "name": "nvim-neotest/neotest",
       "owner": "nvim-neotest",
       "repo": "neotest",
-      "loadOrder": 82,
+      "loadOrder": 106,
       "dependencies": [
         "nvim-neotest/nvim-nio"
       ],
@@ -1466,10 +1887,77 @@
       }
     },
     {
+      "name": "nvim-neotest/neotest-python",
+      "owner": "nvim-neotest",
+      "repo": "neotest-python",
+      "loadOrder": 107,
+      "dependencies": {
+      },
+      "source_file": "extras.lang.python",
+      "is_core": false,
+      "version_info": {
+        "commit": "1b56ca4ba51c6014f986d6548ee629bdc95589d1",
+        "sha256": "0a3dmpcb91r24z9355v1idjbz8s2plkbvlg8xvwyb4fxcjlz8lpl",
+        "fetched_at": "2026-12-12T18:18:57Z"
+      }
+    },
+    {
+      "name": "nvim-neotest/nvim-nio",
+      "owner": "nvim-neotest",
+      "repo": "nvim-nio",
+      "loadOrder": 108,
+      "dependencies": {
+      },
+      "source_file": "extras.dap.core",
+      "extra_sources": [
+        "extras.test.core"
+      ],
+      "is_core": false,
+      "version_info": {
+        "commit": "edcc181a875301dd21840189aa2f2f9ad69fc172",
+        "sha256": "1prligmv9vajqbwhvn37x81sax8s5mhhc4g6q5v00wks056b5mgc",
+        "fetched_at": "2026-12-12T18:18:57Z"
+      }
+    },
+    {
+      "name": "nvim-telescope/telescope-fzf-native.nvim",
+      "owner": "nvim-telescope",
+      "repo": "telescope-fzf-native.nvim",
+      "loadOrder": 109,
+      "dependencies": {
+      },
+      "source_file": "extras.editor.telescope",
+      "is_core": false,
+      "enabled": false,
+      "version_info": {
+        "commit": "b25b749b9db64d375d782094e2b9dce53ad53a40",
+        "sha256": "0f9bsqxqrx22f2bqg09d6rqhaaay8ykvkn5g6i40fkmz8h1c1k0l",
+        "fetched_at": "2026-12-12T18:18:57Z"
+      }
+    },
+    {
+      "name": "nvim-telescope/telescope.nvim",
+      "owner": "nvim-telescope",
+      "repo": "telescope.nvim",
+      "loadOrder": 110,
+      "dependencies": [
+        "nvim-telescope/telescope-fzf-native.nvim"
+      ],
+      "source_file": "extras.editor.telescope",
+      "is_core": false,
+      "cmd": "Telescope",
+      "version_info": {
+        "commit": "1e1bab730218eaf97fce743be3f56e51075928ac",
+        "lazyvim_version_type": "version",
+        "sha256": "1mqpcgikd0hhfhq7chvlrwal8kfdfs0bcwyjyn5s8y11pjvjrr86",
+        "fetched_at": "2026-12-12T18:18:57Z"
+      }
+    },
+    {
       "name": "nvim-treesitter/nvim-treesitter",
       "owner": "nvim-treesitter",
       "repo": "nvim-treesitter",
-      "loadOrder": 83,
+      "loadOrder": 111,
       "dependencies": {
       },
       "source_file": "core.treesitter",
@@ -1485,54 +1973,54 @@
         "TSUninstall"
       ],
       "version_info": {
-        "commit": "52773f0d13a0c11d0c3ef33c14ab6ecc1c17148b",
-        "lazyvim_version": "52773f0d13a0c11d0c3ef33c14ab6ecc1c17148b",
+        "commit": "e5761b293d91875585ff3d96b60fb9d7d778d30a",
+        "lazyvim_version": "e5761b293d91875585ff3d96b60fb9d7d778d30a",
         "lazyvim_version_type": "commit",
         "branch": "main",
-        "sha256": "0cmvfpvr4jqknjpf0m25gq1dxmp7d1rxd685qwjppihdib78wjnz",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "sha256": "09n510iyvr1vy5627kn33id45cfcjnkvig0nngyrgywjgc62ir9x",
+        "fetched_at": "2026-12-25T08:45:26Z"
       }
     },
     {
       "name": "nvim-treesitter/nvim-treesitter-context",
       "owner": "nvim-treesitter",
       "repo": "nvim-treesitter-context",
-      "loadOrder": 84,
+      "loadOrder": 112,
       "dependencies": {
       },
       "source_file": "extras.ui.treesitter-context",
       "is_core": false,
       "event": "LazyFile",
       "version_info": {
-        "commit": "8decd73460d26ef0a0befb745d022dd1fc2c38b8",
-        "sha256": "0q3mmmv7qgsmlr2g4k2rkpy4lhbz3g13jizcqc6m25pa0p2sy2ad",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "commit": "31ec3ecf0e9b3b62d6e725e4aeba5c4d19699800",
+        "sha256": "0dbjr1ngncy68a3ij33n90wvly4ll68w4rn5wny1jd6ib35js04l",
+        "fetched_at": "2026-12-25T08:45:26Z"
       }
     },
     {
       "name": "nvim-treesitter/nvim-treesitter-textobjects",
       "owner": "nvim-treesitter",
       "repo": "nvim-treesitter-textobjects",
-      "loadOrder": 85,
+      "loadOrder": 113,
       "dependencies": {
       },
       "source_file": "core.treesitter",
       "is_core": true,
       "event": "VeryLazy",
       "version_info": {
-        "commit": "5c7b0263797dfd1bd6202f2b219f3b53a80b2187",
-        "lazyvim_version": "5c7b0263797dfd1bd6202f2b219f3b53a80b2187",
+        "commit": "34c0fd669f59b4e4f3d5d0e35989007cce9d7a4c",
+        "lazyvim_version": "34c0fd669f59b4e4f3d5d0e35989007cce9d7a4c",
         "lazyvim_version_type": "commit",
         "branch": "main",
-        "sha256": "1chfsivzkxwaccg89hhzj3njdsq7dshm301z4bfbzzyw7y5sizg5",
-        "fetched_at": "2026-09-09T07:12:27Z"
+        "sha256": "1jj7v9ss5z66d29a4gdp38w3dczd93maaz1dc0z9603labvzgyxg",
+        "fetched_at": "2026-12-25T08:45:26Z"
       }
     },
     {
       "name": "nvimdev/dashboard-nvim",
       "owner": "nvimdev",
       "repo": "dashboard-nvim",
-      "loadOrder": 86,
+      "loadOrder": 114,
       "dependencies": {
       },
       "source_file": "extras.ui.dashboard-nvim",
@@ -1548,7 +2036,7 @@
       "name": "nvimtools/none-ls.nvim",
       "owner": "nvimtools",
       "repo": "none-ls.nvim",
-      "loadOrder": 87,
+      "loadOrder": 115,
       "dependencies": [
         "mason-org/mason.nvim"
       ],
@@ -1556,16 +2044,46 @@
       "is_core": false,
       "event": "LazyFile",
       "version_info": {
-        "commit": "0b281893e36fe147077b49f022bf9cd78af3ad12",
-        "sha256": "00dfmljzp3x14ja65639gxk6wi5fanbfrjhwvadxby4lqxigdbp4",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "commit": "838f6f9df491bf0d3e5afc91866a052ed5d6e680",
+        "sha256": "1sqshsv3r98g092fqr1pbpv7n1iacqp3xp63j9yin425saiw41kv",
+        "fetched_at": "2026-12-11T17:49:56Z"
+      }
+    },
+    {
+      "name": "olimorris/neotest-phpunit",
+      "owner": "olimorris",
+      "repo": "neotest-phpunit",
+      "loadOrder": 116,
+      "dependencies": {
+      },
+      "source_file": "extras.lang.php",
+      "is_core": false,
+      "version_info": {
+        "commit": "40e53c4294726a16f34f1a383a94c570553c6d46",
+        "sha256": "157g3ql99bmx369zc6mipvxdwbwy917c9bskaryb9cg6a3yc18mw",
+        "fetched_at": "2026-12-12T18:18:57Z"
+      }
+    },
+    {
+      "name": "olimorris/neotest-rspec",
+      "owner": "olimorris",
+      "repo": "neotest-rspec",
+      "loadOrder": 117,
+      "dependencies": {
+      },
+      "source_file": "extras.lang.ruby",
+      "is_core": false,
+      "version_info": {
+        "commit": "7629f8c2837becb72090fbafce58506bb56a00f0",
+        "sha256": "0kymhhvkrnldkxz4zdniahvgcal0pf5yxbk09gk8vnshb9422mg8",
+        "fetched_at": "2026-12-12T18:18:57Z"
       }
     },
     {
       "name": "p00f/clangd_extensions.nvim",
       "owner": "p00f",
       "repo": "clangd_extensions.nvim",
-      "loadOrder": 88,
+      "loadOrder": 118,
       "dependencies": {
       },
       "source_file": "extras.lang.clangd",
@@ -1583,10 +2101,25 @@
       }
     },
     {
+      "name": "petertriho/cmp-git",
+      "owner": "petertriho",
+      "repo": "cmp-git",
+      "loadOrder": 119,
+      "dependencies": {
+      },
+      "source_file": "extras.lang.git",
+      "is_core": false,
+      "version_info": {
+        "commit": "3560afaa037ccca9fb7c5806c198e9525498c9bc",
+        "sha256": "16j2q6ypqjalkwrjq0b9ykm4ycx4vg1ssck23izv54malw2fqink",
+        "fetched_at": "2026-12-12T18:18:57Z"
+      }
+    },
+    {
       "name": "pwntester/octo.nvim",
       "owner": "pwntester",
       "repo": "octo.nvim",
-      "loadOrder": 89,
+      "loadOrder": 120,
       "dependencies": {
       },
       "source_file": "extras.util.octo",
@@ -1598,16 +2131,16 @@
       ],
       "cmd": "Octo",
       "version_info": {
-        "commit": "0ddca04c02aab8ba18d2072f9b855f3806adad54",
-        "sha256": "1bcnwsg0lj48ns9k6z37jic5a7ngza8kqmjgpmxk3fyl27vibpar",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "commit": "4b229445735c394ad9659ab28dc9285a26782356",
+        "sha256": "1qkqk2vbgppsa6im9gg12yl1n2wgxnhhinv6h62ks0fxy8lr60fs",
+        "fetched_at": "2026-12-11T17:49:56Z"
       }
     },
     {
       "name": "qvalentin/helm-ls.nvim",
       "owner": "qvalentin",
       "repo": "helm-ls.nvim",
-      "loadOrder": 90,
+      "loadOrder": 121,
       "dependencies": {
       },
       "source_file": "extras.lang.helm",
@@ -1620,10 +2153,30 @@
       }
     },
     {
+      "name": "rafamadriz/friendly-snippets",
+      "owner": "rafamadriz",
+      "repo": "friendly-snippets",
+      "loadOrder": 122,
+      "dependencies": {
+      },
+      "source_file": "extras.coding.blink",
+      "extra_sources": [
+        "extras.coding.luasnip",
+        "extras.coding.mini-snippets",
+        "extras.coding.nvim-cmp"
+      ],
+      "is_core": false,
+      "version_info": {
+        "commit": "7a1c9f7897a4eb078b157a04c7af81e5869215b1",
+        "sha256": "0827lhha887kcp33p38pzi9r1sii4rjiqm7vf324rs0kbvy6mhgl",
+        "fetched_at": "2026-12-12T18:18:57Z"
+      }
+    },
+    {
       "name": "rcarriga/nvim-dap-ui",
       "owner": "rcarriga",
       "repo": "nvim-dap-ui",
-      "loadOrder": 91,
+      "loadOrder": 123,
       "dependencies": [
         "nvim-neotest/nvim-nio"
       ],
@@ -1636,10 +2189,40 @@
       }
     },
     {
+      "name": "roobert/tailwindcss-colorizer-cmp.nvim",
+      "owner": "roobert",
+      "repo": "tailwindcss-colorizer-cmp.nvim",
+      "loadOrder": 124,
+      "dependencies": {
+      },
+      "source_file": "extras.lang.tailwind",
+      "is_core": false,
+      "version_info": {
+        "commit": "3d3cd95e4a4135c250faf83dd5ed61b8e5502b86",
+        "sha256": "15lfjss3rkgvkc4za2mg0h9ia626vpx169rhl99lvlzd68kiz29w",
+        "fetched_at": "2026-12-12T18:18:57Z"
+      }
+    },
+    {
+      "name": "saadparwaiz1/cmp_luasnip",
+      "owner": "saadparwaiz1",
+      "repo": "cmp_luasnip",
+      "loadOrder": 125,
+      "dependencies": {
+      },
+      "source_file": "extras.coding.luasnip",
+      "is_core": false,
+      "version_info": {
+        "commit": "98d9cb5c2c38532bd9bdb481067b20fea8f32e90",
+        "sha256": "037sh4g1747wf07f9sqngiifp89hqww6m2rvizy5ra7jyd04magk",
+        "fetched_at": "2026-12-12T18:18:57Z"
+      }
+    },
+    {
       "name": "saghen/blink.cmp",
       "owner": "saghen",
       "repo": "blink.cmp",
-      "loadOrder": 92,
+      "loadOrder": 126,
       "dependencies": [
         "rafamadriz/friendly-snippets",
         "saghen/blink.compat"
@@ -1660,10 +2243,28 @@
       }
     },
     {
+      "name": "saghen/blink.compat",
+      "owner": "saghen",
+      "repo": "blink.compat",
+      "loadOrder": 127,
+      "dependencies": {
+      },
+      "source_file": "extras.ai.tabnine",
+      "extra_sources": [
+        "extras.lang.julia"
+      ],
+      "is_core": false,
+      "version_info": {
+        "commit": "1454f14a8d855a578ceeba77c62538fa1459a67c",
+        "sha256": "132w0z919fvj5wmjyfkpr59f6pidg522l4hsf2c03033d3xh5i0h",
+        "fetched_at": "2026-12-12T18:18:57Z"
+      }
+    },
+    {
       "name": "scalameta/nvim-metals",
       "owner": "scalameta",
       "repo": "nvim-metals",
-      "loadOrder": 93,
+      "loadOrder": 128,
       "dependencies": [
         "nvim-lua/plenary.nvim"
       ],
@@ -1675,16 +2276,46 @@
         "java"
       ],
       "version_info": {
-        "commit": "a4b20656bf1014404dd63bf9fd5f22fcc50fee52",
-        "sha256": "03qdnhkk4rnq23pdgsakwpk9hw12lsbaxsw2zyq14afzc7rrqnnx",
-        "fetched_at": "2026-09-09T07:12:27Z"
+        "commit": "6b63c1c43613bcd5434cc01b0425fe0b5c02ba7f",
+        "sha256": "04nsqfzq9as7j78894yqxvrc3d9kiwbr1b82prsji08ryyc6wir2",
+        "fetched_at": "2026-12-11T17:49:56Z"
+      }
+    },
+    {
+      "name": "shunsambongi/neotest-testthat",
+      "owner": "shunsambongi",
+      "repo": "neotest-testthat",
+      "loadOrder": 129,
+      "dependencies": {
+      },
+      "source_file": "extras.lang.r",
+      "is_core": false,
+      "version_info": {
+        "commit": "63be77b75a2ad33df39e3c4e4de10e163a21cfef",
+        "sha256": "1ljk81sfi900pidmlgxavjcjrffq1dnqfhilqqccnzj5rb1gjnj9",
+        "fetched_at": "2026-12-12T18:18:57Z"
+      }
+    },
+    {
+      "name": "sidlatau/neotest-dart",
+      "owner": "sidlatau",
+      "repo": "neotest-dart",
+      "loadOrder": 130,
+      "dependencies": {
+      },
+      "source_file": "extras.lang.dart",
+      "is_core": false,
+      "version_info": {
+        "commit": "5d7317b241b6e5e13a552ca9bdf06c461238528b",
+        "sha256": "12h1p21w2qf7i97n2c553gnri7rj6hfk0lf1p7bfc1iac4fvqnld",
+        "fetched_at": "2026-12-12T18:18:57Z"
       }
     },
     {
       "name": "smjonas/inc-rename.nvim",
       "owner": "smjonas",
       "repo": "inc-rename.nvim",
-      "loadOrder": 94,
+      "loadOrder": 131,
       "dependencies": {
       },
       "source_file": "extras.editor.inc-rename",
@@ -1700,39 +2331,39 @@
       "name": "sphamba/smear-cursor.nvim",
       "owner": "sphamba",
       "repo": "smear-cursor.nvim",
-      "loadOrder": 95,
+      "loadOrder": 132,
       "dependencies": {
       },
       "source_file": "extras.ui.smear-cursor",
       "is_core": false,
       "event": "VeryLazy",
       "version_info": {
-        "commit": "f6cb57c342268177f719acc3968b9d8de3ecc969",
-        "sha256": "065761lyr33yza1pz2mlzw9jawqaxp5k9vz5gp1plflvq9af0lj0",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "commit": "ddd99b36308bcbe67c507e388423d779107f2bd5",
+        "sha256": "0rvphzj79w137w9z2rl0x99zqzdx3x0na389gvd6circq1ld2fiq",
+        "fetched_at": "2026-12-25T08:45:26Z"
       }
     },
     {
       "name": "stevearc/aerial.nvim",
       "owner": "stevearc",
       "repo": "aerial.nvim",
-      "loadOrder": 96,
+      "loadOrder": 133,
       "dependencies": {
       },
       "source_file": "extras.editor.aerial",
       "is_core": false,
       "event": "LazyFile",
       "version_info": {
-        "commit": "28fe6e822ae344544c379d60fcb13c9519a1f08a",
-        "sha256": "03lk9czjrq56mnbhlik8vlblbg4z8yc8206m6dpyf8734s70bn15",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "2f9fb98946b915c327e6d918508af53d59d9952a",
+        "sha256": "0plzbc6vswpvfhir22al4y03gab5n388kaw0f38hrnqfy80wpixr",
+        "fetched_at": "2026-12-11T17:49:56Z"
       }
     },
     {
       "name": "stevearc/conform.nvim",
       "owner": "stevearc",
       "repo": "conform.nvim",
-      "loadOrder": 97,
+      "loadOrder": 134,
       "dependencies": [
         "mason-org/mason.nvim"
       ],
@@ -1741,16 +2372,32 @@
       "cmd": "ConformInfo",
       "lazy": true,
       "version_info": {
-        "commit": "016802de402556da54c36bd7359b441266b01cdd",
-        "sha256": "1q1b5dg6x1ch2w16axq3ppvc9yjz2vqlyqfswv74ysh3k4p10ngd",
-        "fetched_at": "2026-09-09T07:12:27Z"
+        "commit": "d016443b1275c990cb7b278777e1129ee403191f",
+        "sha256": "1g2xr6114q9i1cr53ph27xjpjxkxjhm6906rlndwgdg4pdllrrqz",
+        "fetched_at": "2026-12-25T08:45:26Z"
+      }
+    },
+    {
+      "name": "stevearc/dressing.nvim",
+      "owner": "stevearc",
+      "repo": "dressing.nvim",
+      "loadOrder": 135,
+      "dependencies": {
+      },
+      "source_file": "extras.editor.telescope",
+      "is_core": false,
+      "lazy": true,
+      "version_info": {
+        "commit": "2d7c2db2507fa3c4956142ee607431ddb2828639",
+        "sha256": "00wn24vcsww9svbdy6hkfd3q0wb4781lmiig4ygyxs200vzgw73l",
+        "fetched_at": "2026-12-12T18:18:57Z"
       }
     },
     {
       "name": "stevearc/overseer.nvim",
       "owner": "stevearc",
       "repo": "overseer.nvim",
-      "loadOrder": 98,
+      "loadOrder": 136,
       "dependencies": {
       },
       "source_file": "extras.editor.overseer",
@@ -1764,16 +2411,31 @@
       ],
       "lazy": false,
       "version_info": {
-        "commit": "a93d9f6d6defdac4bcd6d2c8ba988650e42e0a0e",
-        "sha256": "0bayl8adgmfxvxp3c3blp67hc2fmf1agnanyiqvxlvfmhd8cxl3q",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "7ce566643eab52317c8444ccb99e812da0f85b20",
+        "sha256": "0yxyzs1hcnsmlah4zxpib61v1285cikip2j94xmc6qsl54zjg8wj",
+        "fetched_at": "2026-12-25T08:45:26Z"
+      }
+    },
+    {
+      "name": "suketa/nvim-dap-ruby",
+      "owner": "suketa",
+      "repo": "nvim-dap-ruby",
+      "loadOrder": 137,
+      "dependencies": {
+      },
+      "source_file": "extras.lang.ruby",
+      "is_core": false,
+      "version_info": {
+        "commit": "fa73da2f5124d10a4cd09ce589441b5901df706a",
+        "sha256": "0brd2vy5xffq239pfsdhzni5c2j6d3qkcx3g30jfyblx60vj3fm0",
+        "fetched_at": "2026-12-12T18:18:57Z"
       }
     },
     {
       "name": "supermaven-inc/supermaven-nvim",
       "owner": "supermaven-inc",
       "repo": "supermaven-nvim",
-      "loadOrder": 99,
+      "loadOrder": 138,
       "dependencies": {
       },
       "source_file": "extras.ai.supermaven",
@@ -1790,10 +2452,25 @@
       }
     },
     {
+      "name": "theHamsta/nvim-dap-virtual-text",
+      "owner": "theHamsta",
+      "repo": "nvim-dap-virtual-text",
+      "loadOrder": 139,
+      "dependencies": {
+      },
+      "source_file": "extras.dap.core",
+      "is_core": false,
+      "version_info": {
+        "commit": "fbdb48c2ed45f4a8293d0d483f7730d24467ccb6",
+        "sha256": "1xg16c3ncs6nrd1gxdrysa1m123vzp17bx0n6v183gi79kw286zj",
+        "fetched_at": "2026-12-12T18:18:57Z"
+      }
+    },
+    {
       "name": "tpope/vim-dadbod",
       "owner": "tpope",
       "repo": "vim-dadbod",
-      "loadOrder": 100,
+      "loadOrder": 140,
       "dependencies": {
       },
       "source_file": "extras.lang.sql",
@@ -1809,7 +2486,7 @@
       "name": "tpope/vim-repeat",
       "owner": "tpope",
       "repo": "vim-repeat",
-      "loadOrder": 101,
+      "loadOrder": 141,
       "dependencies": {
       },
       "source_file": "extras.editor.leap",
@@ -1822,26 +2499,41 @@
       }
     },
     {
+      "name": "tzachar/cmp-tabnine",
+      "owner": "tzachar",
+      "repo": "cmp-tabnine",
+      "loadOrder": 142,
+      "dependencies": {
+      },
+      "source_file": "extras.ai.tabnine",
+      "is_core": false,
+      "version_info": {
+        "commit": "c0167cdc86c15e782c5461ee62aebee89231c2ed",
+        "sha256": "0z0p8n3nmykn05d7p0kcxir5w2wybkjf6dibinaq8zcjxxsgmcc3",
+        "fetched_at": "2026-12-12T18:18:57Z"
+      }
+    },
+    {
       "name": "windwp/nvim-ts-autotag",
       "owner": "windwp",
       "repo": "nvim-ts-autotag",
-      "loadOrder": 102,
+      "loadOrder": 143,
       "dependencies": {
       },
       "source_file": "core.treesitter",
       "is_core": true,
       "event": "LazyFile",
       "version_info": {
-        "commit": "d7220b55e16ed3c04e88086256def5d282429493",
-        "sha256": "1fxz4bw3kzk3v79kmvqxz3dcfky9shf6kh2hramw9gvsvmm38h1g",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "commit": "1d0a655cbb22cfd01d489bf95e990b40d075b477",
+        "sha256": "0j2lzvzwy9ghwhf31bkrmny9gs14m2w5h7094bzkvxy8pjpfxjss",
+        "fetched_at": "2026-12-25T08:45:26Z"
       }
     },
     {
       "name": "xvzc/chezmoi.nvim",
       "owner": "xvzc",
       "repo": "chezmoi.nvim",
-      "loadOrder": 103,
+      "loadOrder": 144,
       "dependencies": {
       },
       "source_file": "extras.util.chezmoi",
@@ -1850,16 +2542,16 @@
         "ChezmoiEdit"
       ],
       "version_info": {
-        "commit": "4167bbec76f693f481a5243f1be521ff0ccf1a6d",
-        "sha256": "0bzvdxmbzmi6qaxm6ay4bxsxrs1pkaw5gwqgsay87041m4mp72p6",
-        "fetched_at": "2026-06-04T16:58:25Z"
+        "commit": "bbe20ff88c34660de43daddc7eded5d7b83839e8",
+        "sha256": "130h5djsnlndk64dghqalhjl1w5mxjps121bakplbmpf87nzrs9d",
+        "fetched_at": "2026-12-25T08:45:26Z"
       }
     },
     {
       "name": "yetone/avante.nvim",
       "owner": "yetone",
       "repo": "avante.nvim",
-      "loadOrder": 104,
+      "loadOrder": 145,
       "dependencies": {
       },
       "source_file": "extras.ai.avante",
@@ -1881,16 +2573,16 @@
         "AvanteToggle"
       ],
       "version_info": {
-        "commit": "fc021f7e0881370aff93f70e4650cbe8669c5912",
-        "sha256": "1p9np0lspkjl1pyw9pzdx0hal4lqqrmj86db0sfvn6kg2sq0ln2d",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "commit": "ffebfbdca26e24de2bae1b6207777e0d92a20c4d",
+        "sha256": "1xg8wf1jm6p91228bf8bpcl1jhs9kg3kak0k894xzddh5mf3a2z1",
+        "fetched_at": "2026-12-25T08:45:26Z"
       }
     },
     {
       "name": "zbirenbaum/copilot.lua",
       "owner": "zbirenbaum",
       "repo": "copilot.lua",
-      "loadOrder": 105,
+      "loadOrder": 146,
       "dependencies": {
       },
       "source_file": "extras.ai.copilot",
@@ -1898,9 +2590,9 @@
       "event": "BufReadPost",
       "cmd": "Copilot",
       "version_info": {
-        "commit": "ba6c1c7e7b2b6b0a93838097bd09c7c83afa30d3",
-        "sha256": "1msjqqdk5kcw3a09qsy10sqvnq7z2i1baksjkyfhzwvmikj8i007",
-        "fetched_at": "2026-11-21T20:34:00Z"
+        "commit": "7eb62241188f9145a7e39fe8d1624c8c68c5bcda",
+        "sha256": "14fdv5wpv06qaha5270dkal8ppxzmqbiqi7j658n4lbrsm7wzw4k",
+        "fetched_at": "2026-12-25T08:45:26Z"
       }
     }
   ]
